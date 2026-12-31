@@ -1,0 +1,40 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 30
+hold cup 161
+wait 85
+shot steamer
+wait 24
+shot vague1
+wait 25
+shot vague2
+wait 44
+shot stable
+wait 33
+hold cdown 32
+wait 32
+shot loin
+hold cup 16
+wait 26
+shot milieu
+hold cup 23
+wait 33
+shot devant
+hold cup 11
+wait 84
+shot toutPres
+quit

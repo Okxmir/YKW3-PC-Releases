@@ -1,0 +1,1 @@
+Set-Location $PSScriptRoot;python Verify23.py;if($LASTEXITCODE){throw "regression"};python Metrics.py ../Release122/KaiVerified KaiVerified;if($LASTEXITCODE){throw "metrics"}

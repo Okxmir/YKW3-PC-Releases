@@ -1,0 +1,28 @@
+Desktop application for owners of the European edition of Yo-kai Watch 3.
+ALZP, ALZF, ALZD, ALZI and ALZS editions according to the sources provided.
+The graphics and sound elements of the game belong to their holders.
+Keep this folder, the compiled program and its data packs on your own hardware.
+
+Clockwork, watchmakerers
+https://github.com/watchmakerers/clockwork
+Working version 118cdcaee63d2f79b1ee36e2908eb8911e776e04 with local adaptations.
+Dear ImGui provided in Clockwork sources.
+MSVC x64 components provided by Microsoft Visual Studio Redist folder.
+PC interface in C# and WPF, Microsoft .NET Framework 4.8.
+Offline processing of images with Real-ESRGAN AnimeVideo v3 by Xintao Wang
+https://github.com/xinntao/Real-ESRGAN
+https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan
+The game uses preprocessed images. No models are loaded during gameplay.
+The build tools, including PyTorch CUDA and FFmpeg, are separate from the application.
+
+Windows binary libraries, vcpkg versions
+bzip2_1.0.8
+curl_8.24.0
+libarchive_3.8.9
+libjpeg-turbo_3.2.2
+liblzma_5.8.5
+libspng_0.7.4
+lz4_1.12.0
+sdl3_3.5.2
+zlib_1.4
+zstd_1.6.0

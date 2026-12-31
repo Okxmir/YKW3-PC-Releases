@@ -1,0 +1,51 @@
+wait 550
+key K 14
+wait 506
+until titre 640
+shot titre
+wait 24
+joy b 14
+until journal 512
+wait 117
+shot menu
+wait 22
+joy b 14
+wait 212
+shot reprise
+wait 189
+shot debut
+wait 31
+joy y 12
+wait 132
+shot menuPad
+wait 44
+joy a 13
+wait 126
+shot retour
+pixel 1776 810 15
+wait 166
+shot souris
+wait 34
+key J 11
+wait 136
+shot ferme
+wait 35
+axis lefty -31000 43
+wait 54
+shot marche
+wait 51
+joy leftstick 12
+wait 54
+shot tactile
+wait 48
+joy leftstick 12
+wait 59
+shot normal
+axis rightx 28000 36
+wait 38
+shot cible
+joy rightstick 16
+wait 41
+shot curseur
+wait 74
+quit

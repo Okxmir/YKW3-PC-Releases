@@ -1,0 +1,64 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 44
+hold x 13
+wait 140
+shot base
+wait 46
+shot carnet
+click 362 42 12
+wait 110
+shot avis
+hold right 12
+wait 47
+shot spots
+hold left 12
+wait 46
+click 275 42 12
+wait 110
+shot reprisePad
+hold right 12
+wait 47
+shot inventaire
+hold right 12
+wait 47
+shot quetes
+hold right 12
+wait 47
+shot aide
+hold down 12
+wait 53
+shot suite
+hold left 12
+wait 42
+shot outils
+click 422 110 11
+wait 105
+shot vide
+click 216 110 11
+wait 114
+shot retour
+click 362 42 12
+wait 108
+shot raccourci
+click 275 42 12
+wait 114
+shot premier
+hold b 11
+wait 110
+shot ferme
+quit

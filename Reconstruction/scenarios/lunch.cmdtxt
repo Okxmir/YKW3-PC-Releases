@@ -1,0 +1,201 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 45
+hold cleft 15
+wait 30
+hold cright 11
+wait 33
+hold cdown 31
+wait 22
+hold cright 8
+wait 25
+hold cup 16
+wait 31
+shot facePoste
+hold a 12
+wait 155
+shot discussion
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+wait 22
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+wait 22
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+wait 22
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+shot poste16
+wait 22
+hold a 10
+wait 86
+hold a 10
+wait 86
+hold a 10
+wait 86
+wait 22
+wait 113
+shot posteFin
+hold a 10
+wait 75
+hold a 10
+wait 75
+hold a 10
+wait 75
+wait 22
+hold a 10
+wait 75
+hold a 10
+wait 75
+hold a 10
+wait 75
+wait 22
+hold a 10
+wait 75
+hold a 10
+wait 75
+hold a 10
+wait 75
+shot preuves9
+wait 22
+hold a 10
+wait 75
+hold a 10
+wait 75
+hold a 10
+wait 75
+wait 22
+hold a 10
+wait 75
+hold a 10
+wait 75
+hold a 10
+wait 75
+wait 22
+hold a 10
+wait 75
+hold a 10
+wait 75
+hold a 10
+wait 75
+wait 22
+wait 113
+shot preuvesFin
+hold a 10
+wait 80
+hold a 10
+wait 80
+hold a 10
+wait 80
+shot mission3
+wait 22
+hold a 10
+wait 80
+hold a 10
+wait 80
+hold a 10
+wait 80
+wait 22
+hold a 10
+wait 80
+hold a 10
+wait 80
+hold a 10
+wait 80
+shot mission9
+wait 22
+hold a 10
+wait 80
+hold a 10
+wait 80
+hold a 10
+wait 80
+wait 22
+hold a 10
+wait 80
+hold a 10
+wait 80
+wait 22
+wait 113
+shot missionFin
+hold a 10
+wait 79
+hold a 10
+wait 79
+hold a 10
+wait 79
+hold a 10
+wait 79
+shot interpole4
+wait 22
+hold a 10
+wait 79
+hold a 10
+wait 79
+hold a 10
+wait 79
+hold a 10
+wait 79
+shot interpole8
+wait 124
+shot attMenu
+wait 45
+hold right 12
+wait 88
+shot droite
+wait 26
+hold left 12
+wait 88
+shot gauche
+wait 26
+axis leftx 30000 14
+wait 94
+shot stickD
+wait 26
+axis leftx -30000 14
+wait 92
+shot stickG
+wait 42
+click 265 48 11
+wait 160
+shot choisi
+wait 92
+shot reponse
+wait 55
+quit

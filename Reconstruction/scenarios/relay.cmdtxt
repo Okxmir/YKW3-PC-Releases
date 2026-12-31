@@ -1,0 +1,89 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 45
+hold a 12
+wait 149
+shot accueil
+hold a 12
+wait 192
+shot plein
+wait 43
+hold a 12
+wait 139
+shot voeux
+wait 36
+hold a 12
+wait 143
+shot options
+click 284 24 12
+wait 82
+shot serviceMed
+wait 38
+click 392 27 12
+wait 178
+shot equipe
+wait 55
+click 24 220 12
+wait 156
+shot retour
+wait 40
+click 358 98 12
+wait 70
+shot fille
+wait 30
+click 393 24 12
+wait 148
+shot autre
+wait 47
+shot autreB
+click 263 186 12
+wait 128
+shot retrouve
+wait 38
+click 128 23 12
+wait 67
+shot journal
+wait 30
+click 128 23 12
+wait 164
+shot sauve
+click 262 162 12
+wait 170
+shot finJournal
+wait 25
+hold a 12
+wait 141
+shot apresJournal
+wait 39
+click 356 103 12
+wait 77
+shot vaF
+wait 25
+click 393 24 12
+wait 168
+shot fiche
+wait 25
+click 370 186 12
+wait 148
+shot voyage
+wait 191
+shot voyageB
+wait 269
+shot voyageC
+wait 168
+shot voyageD
+quit

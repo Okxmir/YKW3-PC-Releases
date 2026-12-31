@@ -1,0 +1,53 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 52
+hold cup 80
+wait 25
+shot ec1
+wait 18
+hold cleft 131
+wait 25
+shot ec2
+wait 18
+click 86 137 11
+wait 57
+shot plus
+wait 21
+click 15 137 11
+wait 68
+shot moins
+wait 25
+hold cup 115
+wait 25
+shot end1
+wait 18
+hold cdown 163
+wait 25
+shot end2
+wait 18
+hold cleft 252
+wait 25
+shot end3
+wait 18
+hold cup 105
+wait 25
+shot end4
+wait 18
+wait 61
+shot loin
+wait 32
+quit

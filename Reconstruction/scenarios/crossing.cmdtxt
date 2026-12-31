@@ -1,0 +1,88 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 45
+expand
+wait 44
+shot tactile
+wait 30
+expand
+wait 47
+shot plan
+wait 33
+pixel 411 906 22
+wait 115
+shot coin
+wait 55
+pixel 409 749 12
+wait 72
+shot pres
+wait 33
+pixel 405 885 12
+wait 113
+shot route
+wait 21
+click 102 194 11
+wait 164
+shot carte
+wait 168
+shot carteB
+wait 143
+shot carteC
+wait 136
+shot carteD
+wait 25
+pixel 682 535 12
+wait 128
+shot est
+wait 29
+pixel 45 535 12
+wait 133
+shot ouest
+wait 22
+expand
+wait 47
+shot entiere
+wait 31
+expand
+wait 46
+drag 172 132 172 94 79
+wait 85
+shot rapproche
+wait 45
+drag 172 94 172 132 79
+wait 79
+shot eloigne
+wait 46
+hold b 12
+wait 134
+shot retour
+wait 90
+shot stable
+wait 126
+shot stableB
+wait 45
+hold cleft 146
+wait 65
+shot eloigneB
+wait 138
+shot eloigneC
+wait 30
+click 396 184 12
+wait 122
+shot ouvert
+wait 44
+quit

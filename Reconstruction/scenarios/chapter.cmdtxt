@@ -1,0 +1,150 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 94
+wait 66
+hold a 12
+wait 152
+shot passe
+wait 30
+hold a 12
+wait 351
+shot arrivee
+wait 246
+shot voyage
+wait 76
+hold start 12
+wait 82
+shot quaiPause
+wait 26
+click 210 198 12
+wait 85
+shot quaiOption
+wait 33
+click 146 168 12
+wait 178
+wait 280
+shot quaiSuite
+wait 200
+hold start 12
+wait 82
+wait 26
+click 210 198 12
+wait 85
+wait 33
+click 146 168 12
+wait 178
+shot brochetteFin
+wait 280
+wait 200
+shot brochetteApres
+hold a 10
+wait 180
+hold a 10
+wait 180
+wait 22
+hold a 10
+wait 180
+hold a 10
+wait 180
+wait 22
+hold a 10
+wait 180
+hold a 10
+wait 180
+wait 22
+until repas 460
+wait 82
+shot place
+target plat_B 1250
+wait 86
+shot B
+click 214 96 10
+wait 21
+shot Bfait
+target X 2050
+wait 83
+shot X
+click 304 218 9
+wait 28
+shot Xfait
+target bilan_repas 3300
+wait 194
+shot note
+click 214 104 12
+wait 460
+wait 138
+shot jardin
+wait 33
+hold start 12
+wait 82
+wait 26
+click 210 198 12
+wait 85
+wait 33
+click 146 168 12
+wait 178
+wait 280
+shot retourPSuite
+wait 200
+wait 199
+hold start 12
+wait 82
+wait 26
+click 210 198 12
+wait 85
+wait 33
+click 146 168 12
+wait 178
+shot dodoFin
+wait 280
+wait 200
+wait 197
+shot bureau
+wait 22
+hold start 12
+wait 82
+wait 26
+click 210 198 12
+wait 85
+wait 33
+click 146 168 12
+wait 178
+shot employeFin
+wait 280
+wait 200
+wait 311
+shot teaser
+until notification 3030
+wait 110
+shot pages
+wait 78
+shot infoP
+wait 62
+shot infoQ
+click 207 124 12
+wait 197
+shot ecriture
+wait 37
+click 269 154 12
+wait 201
+shot chapitreFait
+wait 75
+hold a 12
+wait 200
+shot ensuite
+wait 216
+shot choix
+wait 68
+quit

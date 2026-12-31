@@ -1,0 +1,38 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 41
+click 102 194 11
+wait 147
+shot carte
+wait 35
+drag 172 95 172 132 85
+wait 80
+shot grande
+wait 48
+drag 172 132 172 94 79
+wait 76
+shot retour
+wait 36
+click 173 70 11
+wait 70
+shot bulle
+wait 45
+hold b 12
+wait 151
+shot suite
+wait 45
+quit

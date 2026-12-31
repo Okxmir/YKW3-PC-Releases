@@ -1,0 +1,456 @@
+{
+  "hero": {
+    "ecrans": {
+      "titre": "titre",
+      "menu": "journal",
+      "fille": "hero",
+      "stableF": "confirmation",
+      "annuleF": "hero",
+      "garcon": "hero",
+      "validerN": "confirmation",
+      "discussion": "lecture dialogue"
+    },
+    "actions": "fille garcon choisir"
+  },
+  "new-game": {
+    "ecrans": {
+      "titre": "titre",
+      "menu": "journal",
+      "names": "noms",
+      "saisie": "clavier",
+      "hailey": "clavier",
+      "noms": "noms",
+      "confirmer": "confirmation",
+      "pub": "nom_public",
+      "choice": "confirmation",
+      "pause": "pause",
+      "mange": "meal",
+      "score": "meal",
+      "famille3": "dialogue",
+      "avion3": "sous-titres"
+    },
+    "actions": "clavier identites accepter defilement bilan_repas"
+  },
+  "devices": {
+    "ecrans": {
+      "titre": "titre",
+      "menu": "journal",
+      "debut": "exploration",
+      "menuPad": "applications",
+      "retour": "exploration",
+      "souris": "applications",
+      "marche": "exploration",
+      "tactile": "tactile",
+      "normal": "exploration"
+    },
+    "actions": "yo_kai_pad application tactile"
+  },
+  "battle-start": {
+    "ecrans": {
+      "base": "loupe",
+      "rencontreK": "dialogue",
+      "invocation": "sous-titres",
+      "debutB": "preparation_combat",
+      "lecon": "cours_combat",
+      "boutons": "combat",
+      "selection": "choix_combat",
+      "cat": "charge",
+      "final": "victoire",
+      "bilan": "recompenses",
+      "impact": "attaque",
+      "effet": "attaque"
+    },
+    "actions": "combattre formation ame geste experience"
+  },
+  "medallium": {
+    "ecrans": {
+      "atlas": "carte",
+      "loin": "carte",
+      "pad": "applications_equipe",
+      "medallium": "medallium",
+      "nom": "recherche_medallium",
+      "bio3": "recherche_medallium",
+      "modele": "observation",
+      "tourne": "observation",
+      "dossier": "applications_equipe",
+      "formation": "formation",
+      "inventaireMedaille": "reserve",
+      "reserveRef": "tactile",
+      "actionsEns": "reserve",
+      "moyen": "confirmation",
+      "cibleZoom": "observation"
+    },
+    "actions": "ordre liste zoom_avant rotation_gauche equipe information"
+  },
+  "shop": {
+    "ecrans": {
+      "choisir": "reponses",
+      "shop": "shop",
+      "refus": "confirmation",
+      "deux": "quantite",
+      "valider": "confirmation",
+      "paye": "shop",
+      "sortie": "exploration"
+    },
+    "actions": "commerce prix quantite argent"
+  },
+  "battle-healing": {
+    "ecrans": {
+      "debut3": "preparation_combat",
+      "dispo3": "placement",
+      "burger": "objets_combat",
+      "donner": "donner_objet",
+      "hotdog": "objets_combat",
+      "soin2": "donner_objet",
+      "vie": "combat",
+      "gagne": "victoire",
+      "prix": "recompenses"
+    },
+    "actions": "sac sur_allie sur_adversaire reserve"
+  },
+  "battle-tutorial": {
+    "ecrans": {
+      "plateau": "preparation_combat",
+      "dispo": "placement",
+      "introD": "combat",
+      "programme": "cours_combat",
+      "colFin": "cours_combat"
+    },
+    "actions": "combattre preparer"
+  },
+  "map": {
+    "ecrans": {
+      "debut": "exploration",
+      "carte": "carte",
+      "grande": "carte",
+      "bulle": "carte",
+      "suite": "exploration"
+    },
+    "actions": "lieu zoom quartier defiler bulle"
+  },
+  "portraits": {
+    "ecrans": {
+      "debut": "exploration",
+      "usapyon": "dialogue",
+      "amieB": "dialogue"
+    },
+    "actions": "lire defilement"
+  },
+  "skill": {
+    "ecrans": {
+      "skill": "preparation_combat",
+      "aptitudes": "preparation_combat",
+      "confettisEquipe": "combat",
+      "confettisTriomphe": "victoire",
+      "confettisArgent": "recompenses",
+      "confettisFin": "exploration"
+    },
+    "actions": "combattre preparer formation objets"
+  },
+  "objective": {
+    "ecrans": {
+      "debut": "exploration",
+      "plus": "exploration",
+      "moins": "exploration",
+      "loin": "exploration"
+    },
+    "actions": "plan lieu yo_kai_pad"
+  },
+  "chapter": {
+    "ecrans": {
+      "debut": "exploration",
+      "passe": "lecture",
+      "quaiPause": "pause",
+      "B": "meal",
+      "X": "meal",
+      "teaser": "sous-titres",
+      "infoP": "notification",
+      "ecriture": "ecriture",
+      "chapitreFait": "confirmation",
+      "choix": "hero"
+    },
+    "actions": "invite_X garcon fille",
+    "ecriture": true
+  },
+  "meal": {
+    "ecrans": {
+      "titre": "titre",
+      "names": "noms",
+      "debutTable": "meal",
+      "B5": "meal",
+      "intrus": "meal",
+      "suiteX": "meal",
+      "final": "meal",
+      "stable": "meal",
+      "famille3": "dialogue"
+    },
+    "actions": "plat_B invite_X X bilan_repas"
+  },
+  "medallium-friend": {
+    "ecrans": {
+      "nom": "recherche_medallium",
+      "ami": "recherche_medallium",
+      "modele": "observation",
+      "moyen": "observation",
+      "cibleZoom": "observation",
+      "tourne": "observation",
+      "bilan": "recherche_medallium"
+    },
+    "actions": "ordre rotation_gauche zoom_avant"
+  },
+  "route": {
+    "ecrans": {
+      "debut": "exploration",
+      "sud3": "exploration",
+      "rue2": "exploration",
+      "gare1": "exploration",
+      "vert3": "exploration",
+      "rame3": "exploration",
+      "portillon": "exploration"
+    },
+    "actions": "plan lieu recherche radar"
+  },
+  "relay": {
+    "ecrans": {
+      "debut": "exploration",
+      "options": "relay",
+      "serviceMed": "relay",
+      "equipe": "medailles",
+      "retour": "relay",
+      "fille": "relay",
+      "autreB": "changement",
+      "retrouve": "relay",
+      "journal": "relay",
+      "sauve": "ecriture",
+      "finJournal": "confirmation",
+      "apresJournal": "relay",
+      "fiche": "changement",
+      "voyageD": "dialogue"
+    },
+    "actions": "journal medailles choisir retour garcon fille revenir changer_heros",
+    "ecriture": true
+  },
+  "park": {
+    "ecrans": {
+      "debut": "exploration",
+      "tactile": "tactile",
+      "plan": "exploration",
+      "carte": "carte",
+      "carteB": "carte",
+      "carteC": "carte",
+      "carteD": "carte",
+      "entiere": "tactile",
+      "rapproche": "carte",
+      "eloigne": "carte",
+      "retour": "exploration",
+      "stable": "exploration",
+      "stableB": "exploration"
+    },
+    "actions": "plan quartier tactile bulle zoom defiler"
+  },
+  "wheel": {
+    "ecrans": {
+      "debut": "exploration",
+      "borne": "dialogue",
+      "profFin": "jeu",
+      "depart": "pieces",
+      "pivote": "pieces",
+      "pivoteB": "pieces",
+      "piece": "confirmation",
+      "tirage": "tirage",
+      "lancer": "confirmation",
+      "roue1": "wheel",
+      "suitLot": "lot",
+      "recu": "dialogue"
+    },
+    "actions": "changer tickets pieces tourner consigne recevoir",
+    "ecriture": true
+  },
+  "crossing": {
+    "ecrans": {
+      "debut": "exploration",
+      "tactile": "tactile",
+      "plan": "exploration",
+      "carte": "carte",
+      "carteB": "carte",
+      "carteC": "carte",
+      "carteD": "carte",
+      "entiere": "tactile",
+      "rapproche": "carte",
+      "eloigne": "carte",
+      "retour": "exploration",
+      "stable": "exploration",
+      "stableB": "exploration",
+      "coin": "exploration",
+      "pres": "exploration",
+      "route": "exploration",
+      "est": "carte",
+      "ouest": "carte",
+      "eloigneB": "exploration",
+      "eloigneC": "exploration",
+      "ouvert": "applications_equipe"
+    },
+    "actions": "plan quartier tactile bulle zoom defiler yo_kai_pad"
+  },
+  "tracking": {
+    "ecrans": {
+      "debut": "exploration",
+      "appB": "applications_equipe",
+      "cleB": "applications_equipe",
+      "dossiers": "quetes",
+      "dossiersRef": "tactile",
+      "dossiersStable": "quetes",
+      "triQuete": "quetes",
+      "retourTri": "quetes",
+      "choix2": "quetes",
+      "choix1": "quetes",
+      "navigation": "confirmation",
+      "navigationRef": "tactile",
+      "navigationStable": "confirmation",
+      "accord": "confirmation",
+      "sortie": "quetes",
+      "destination": "applications_equipe",
+      "trace": "exploration",
+      "histoire": "exploration",
+      "priorite": "exploration",
+      "plan": "carte",
+      "pret": "exploration"
+    },
+    "actions": "objectif plan quartier liste categories changer choisir oui retour"
+  },
+  "lunch": {
+    "ecrans": {
+      "debut": "exploration",
+      "discussion": "dialogue",
+      "posteFin": "jeu",
+      "preuvesFin": "dialogue",
+      "mission3": "guide_carte",
+      "attMenu": "lunch",
+      "droite": "lunch",
+      "gauche": "lunch",
+      "stickD": "lunch",
+      "stickG": "lunch",
+      "reponse": "dialogue"
+    },
+    "actions": "quartier reponse sushi tempura lire"
+  },
+  "precision": {
+    "ecrans": {
+      "debut": "exploration",
+      "loupe0": "loupe",
+      "delta1": "loupe",
+      "delta2": "loupe",
+      "delta3": "loupe",
+      "delta4": "loupe",
+      "delta5": "loupe",
+      "delta6": "loupe",
+      "delta7": "loupe",
+      "delta8": "loupe",
+      "delta9": "loupe",
+      "delta10": "loupe",
+      "repriseB": "exploration"
+    },
+    "actions": "plan chercher retour"
+  },
+  "targeting": {
+    "ecrans": {
+      "debut": "exploration",
+      "viseMarche": "loupe",
+      "viseBal": "loupe",
+      "trouve": "lecture",
+      "parler": "dialogue",
+      "pret": "preparation_combat",
+      "introCible": "cours_combat",
+      "finExplication": "cours_combat",
+      "actif": "combat",
+      "viser": "targeting",
+      "stick": "targeting",
+      "stickRetour": "targeting",
+      "glisse": "targeting",
+      "tir": "targeting",
+      "lancer": "targeting",
+      "fin": "combat",
+      "apres": "combat",
+      "repriseTir": "targeting",
+      "retire": "combat"
+    },
+    "actions": "chercher prendre lire combattre preparer avancer cible viser retirer retour"
+  },
+  "stopover": {
+    "ecrans": {
+      "debut": "exploration",
+      "steamer": "exploration",
+      "vague1": "exploration",
+      "vague2": "exploration",
+      "stable": "exploration",
+      "loin": "exploration",
+      "milieu": "exploration",
+      "devant": "exploration",
+      "toutPres": "exploration"
+    },
+    "actions": "plan yo_kai_pad"
+  },
+  "faces": {
+    "ecrans": {
+      "debut": "exploration",
+      "destination": "loupe",
+      "visiter": "loupe",
+      "recompense": "decouverte",
+      "actions2": "dialogue",
+      "actions4": "dialogue",
+      "retrait": "dialogue",
+      "retour": "dialogue"
+    },
+    "actions": "lire defilement"
+  },
+  "applications": {
+    "ecrans": {
+      "debut": "exploration",
+      "carnet": "applications",
+      "inventaire": "applications",
+      "quetes": "applications",
+      "aide": "applications",
+      "suite": "applications",
+      "outils": "applications",
+      "vide": "applications",
+      "retour": "applications",
+      "raccourci": "applications",
+      "premier": "applications",
+      "ferme": "exploration"
+    },
+    "actions": "yo_kai_pad portefeuille pages application page_precedente page_suivante"
+  },
+  "pad-team": {
+    "ecrans": {
+      "debut": "exploration",
+      "carnet": "applications_equipe",
+      "inventaire": "applications_equipe",
+      "quetes": "applications_equipe",
+      "aide": "applications_equipe",
+      "suite": "applications_equipe",
+      "outils": "applications_equipe",
+      "vide": "applications_equipe",
+      "retour": "applications_equipe",
+      "raccourci": "applications_equipe",
+      "premier": "applications_equipe",
+      "ferme": "exploration",
+      "avis": "applications_equipe",
+      "spots": "applications_equipe"
+    },
+    "actions": "yo_kai_pad portefeuille pages application gauche droite"
+  },
+  "news": {
+    "ecrans": {
+      "debut": "exploration",
+      "mom": "dialogue",
+      "nouvellesA": "reponses",
+      "nouvellesB": "reponses",
+      "alternate": "reponses",
+      "nouvellesH": "reponses",
+      "suite": "dialogue",
+      "livre": "jeu",
+      "texte": "jeu"
+    },
+    "actions": "lire defilement reponse"
+  }
+}

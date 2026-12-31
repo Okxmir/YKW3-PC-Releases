@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Test report · Yo-kai Watch 3 for Windows</title>
+<link rel="icon" href="Images/icone.png">
+<style>
+:root{--ink:#132647;--text:#344963;--yellow:#ffcf32;--link:#075fa8;--rule:#c5d6e5;--paper:#fffdf6;--pale:#f0f7fd;--teal:#007b72}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color:var(--text);background:var(--paper);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+h1,h2,h3,h4,b,strong,summary{color:var(--ink)}h1,h2,h3,h4,p,figure,dl,dd{margin:0}
+h1,h2,h3,h4,.identity{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;letter-spacing:-.032em;line-height:1.15;font-weight:840}
+a{color:var(--link);text-underline-offset:4px;text-decoration-thickness:1.5px}
+a:hover,nav a:hover{color:#ab3028}
+a:focus-visible,button:focus-visible,.table:focus-visible{outline:3px solid #ed7400;outline-offset:3px}
+picture,img{display:block;max-width:100%}
+.wrap{width:min(1190px,91vw);margin-inline:auto}
+header{background:var(--ink);border-bottom:5px solid var(--yellow);color:#fff}
+header .wrap,.identity,.links,.cap,.details,.foot,.tabs{display:flex;align-items:center}
+header .wrap,.cap,.details,.foot{justify-content:space-between}
+header .wrap{padding:10px 0;gap:12px}
+.identity{font-size:21px;gap:12px}
+.identity img{width:42px;height:42px;border-radius:12px}
+.links,.foot{gap:20px;flex-wrap:wrap}
+.links a{color:white;font-size:15px;font-weight:600}
+.links a:hover{color:var(--yellow)}
+.lead{display:grid;grid-template-columns:1fr .95fr;gap:6%;padding:42px 0 34px;align-items:center}
+.kicker,.head{font-size:13px;font-weight:760;text-transform:uppercase;letter-spacing:.11em;color:var(--link)}
+h1{font-size:clamp(38px,4.2vw,59px);margin:9px 0 17px}
+.lead p{font-size:18px;max-width:53ch}
+.lead figure{overflow:hidden;border:3px solid var(--ink);border-radius:16px;background:var(--ink);box-shadow:0 6px 0 var(--yellow)}
+.lead img{width:100%;height:auto;aspect-ratio:16/9}
+figcaption{padding:9px 13px 10px;font-size:14px;color:#fff;line-height:1.4}
+figcaption a{font-weight:700;color:var(--yellow)}
+figcaption a:hover{color:white}
+dl{display:grid;grid-template-columns:1fr .9fr 1.15fr 1fr;padding:20px 0 22px;border-block:1px solid var(--rule);margin-top:5px}
+dl>div{border-left:1px solid var(--rule);display:flex;flex-direction:column-reverse;justify-content:flex-end;padding-left:clamp(18px,3vw,54px)}
+dl>div:first-child{border:0;padding:0}
+dt{font-weight:600;font-size:15px}
+dd{color:var(--ink);font-weight:840;font-size:clamp(26px,3vw,38px);line-height:1.16;font-variant-numeric:tabular-nums}
+main{display:grid;grid-template-columns:234px minmax(0,1fr);gap:clamp(32px,5vw,86px);align-items:start;padding:40px 0}
+nav{position:sticky;top:24px;display:grid;gap:3px;max-height:calc(100vh - 48px);overflow:auto;padding:5px}
+.head{margin:0 0 9px 12px}
+nav a{font-size:15px;font-weight:660;display:flex;gap:11px;color:var(--ink);padding:10px 12px;border-radius:10px;text-decoration:none}
+nav a span{color:#537088;font-variant-numeric:tabular-nums}
+nav a[aria-current]{background:var(--ink);color:white}
+nav a[aria-current] span{color:var(--yellow)}
+nav .raccourci{font-size:14px;color:var(--link);text-decoration:underline;padding:4px 12px}
+nav hr{border:0;border-top:1px solid var(--rule);width:100%;margin:16px auto}
+article{min-width:0;max-width:875px}
+article>p:first-child{font-size:18px;color:var(--ink);line-height:1.54;border-left:5px solid var(--yellow);padding:1px 0 1px 17px}
+h2{display:flex;align-items:baseline;gap:15px;font-size:clamp(28px,3vw,36px);border-top:1px solid var(--rule);margin:52px 0 20px;padding-top:33px}
+h2 span{background-color:var(--yellow);color:var(--ink);font-size:17px;font-weight:800;min-width:41px;border-radius:8px;padding:7px 8px;align-self:start;margin-top:3px;text-align:center;letter-spacing:0}
+h3{font-size:24px;margin:32px 0 14px}
+article p,ul,ol{margin-bottom:18px}
+li{margin:7px 0}
+li::marker{font-weight:700;color:var(--link)}
+code{font:600 .94em/1.5 Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
+pre{background:var(--ink);padding:17px 19px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+pre code{font-size:14px;color:white;font-weight:500}
+.table{max-width:100%;overflow-x:auto;border:1px solid var(--rule);border-radius:12px;background:white;margin:20px 0 22px}
+table{width:100%;border-spacing:0;font:15px/1.53 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+th{text-align:left;color:#fff;background:var(--ink);line-height:1.35}
+td,th{padding:11px 14px;vertical-align:top}
+tbody tr+tr td{border-top:1px solid #dfeaf1}
+tr:nth-child(even){background:#f4f9fc}
+td:first-child{color:var(--ink);min-width:158px;font-weight:650}
+td[style*="right"],td[align=right]{white-space:nowrap}
+.experiment{background:var(--pale);border:1px solid var(--rule);border-radius:16px;padding:23px 26px;margin:25px 0}
+.experiment h4{font-size:19px}
+.experiment>p{margin:7px 0 12px;font-size:15px}
+.tabs{gap:7px;flex-wrap:wrap;margin:15px 0}
+.tabs button{cursor:pointer;background:white;border:1px solid #aac2d8;color:var(--ink);font:650 15px/1.3 "Segoe UI",system-ui,sans-serif;padding:9px 16px;border-radius:40px}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.measure{margin:18px 0}
+.measure h4{font-size:16px}
+.cap,.details{gap:8px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.cap b{font-size:23px;color:var(--link)}
+.interpol .cap b{color:var(--teal)}
+.cap small{font-size:16px}
+.track{height:13px;background:#d6e6f4;border-radius:8px;overflow:hidden}
+.track div{height:100%;background:var(--link);border-radius:inherit}
+.interpol .track div{background:var(--teal)}
+.details{font-size:14px;margin:5px 0 16px}
+.experiment .note{border-top:1px solid var(--rule);margin:12px 0 0;padding-top:14px}
+footer{padding:20px 0 32px;border-top:1px solid var(--rule);font-size:15px}
+[hidden]{display:none!important}
+@media(max-width:940px){
+.lead{grid-template-columns:1fr .8fr;gap:4%}.lead p{font-size:16px}
+main{grid-template-columns:1fr;gap:25px;padding-top:24px}
+nav{position:static;max-height:none;grid-template-columns:repeat(3,minmax(0,1fr))}
+nav .head,nav hr{grid-column:1/-1}nav hr{margin:7px 0}nav a{font-size:14px}
+article{max-width:none}dt{font-size:14px}}
+@media(max-width:710px){
+header .wrap,.foot{flex-wrap:wrap;gap:9px}.identity{font-size:19px}.identity img{width:35px;height:35px}
+.links{gap:14px}.links a{font-size:14px}
+.lead{display:block;padding:28px 0}.lead figure{margin-top:20px}.lead p{max-width:none}
+dl{grid-template-columns:repeat(2,1fr);gap:16px 0}
+dl>div:nth-child(odd){border:none;padding:0}dt{line-height:1.3}
+nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav a{padding:9px 5px;line-height:1.33;gap:7px}nav .raccourci,.head{padding-left:5px;margin-left:0}
+h2{margin-top:32px;padding-top:22px;gap:9px}h2 span{min-width:30px;font-size:14px;padding:6px}
+article>p:first-child{font-size:16px}
+td,th{padding:10px 11px}td:first-child{min-width:114px}
+.table:has(th:nth-child(3)) table{min-width:650px}
+.experiment{padding:17px}.tabs button{padding:8px 11px;font-size:14px}.cap b{font-size:21px}.details{display:grid;gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+nav,header,footer,.tabs,.lead figure{display:none!important}body{background:white;color:black;font-size:10pt}
+main,.wrap,.lead{display:block;width:100%;max-width:none}article{max-width:none}article a{color:inherit;text-decoration:none}.table{overflow:visible}
+table{font-size:9pt}td,th{padding:6px 7px}td:first-child{min-width:0}th,pre code{color:black}h2,h3{break-after:avoid}
+.measure[hidden]{display:block!important}.measure h4[hidden]{display:block!important}tr,.measure{break-inside:avoid}
+}
+</style>
+</head>
+<body id="debut">
+<header><div class="wrap"><div class="identity"><img width="42" height="42" src="Images/icone.png" alt="">Yo-kai Watch 3</div>
+<div class="links"><a href="../Guide.html">Game Guide</a><a href="../INSTALLATION.txt">Installation</a><a href="RAPPORT.md">Markdown version</a></div></div></header>
+<div class="wrap">
+<section class="lead">
+<div><div class="kicker">Windows x64 &nbsp; / 1920 × 1080</div>
+<h1>Test report</h1>
+<p>How the game runs on PC, where tactile controls are found and what has been verified on the five European editions.</p></div>
+<figure><a href="Images/ville.png" aria-label="Open the capture of St. Peanutsburg in full size"><img width="1920" height="1080" src="Images/ville.png" alt="Map of St. Peanutsburg. The name is placed on the left above the neighborhood."></a><figcaption>St. Peanutsburg <a href="../Guide.html#comparer">Compare images</a></figcaption></figure>
+</section>
+<dl><div><dt>textures reread on the graphics card</dt><dd>@@IMAGES@@</dd></div><div><dt>controlled films</dt><dd>@@FILMS@@</dd></div><div><dt>monitoring</dt><dd>@@SEANCES@@</dd></div><div><dt>of the journeys involved</dt><dd>@@MINUTES@@ min</dd></div></dl>
+<main><nav aria-label="Contents"><div class="head">In the report</div>@@NAV@@<hr>
+<a class="raccourci" href="#fluidite">Compare Fluidity</a>
+<a class="raccourci" href="#verifier-ou-completer-une-zone">Complete an area</a>
+<a class="raccourci" href="verification.json">Detailed results</a></nav>
+<article>@@ARTICLE@@</article></main>
+<footer class="foot"><b>Five European editions</b><a href="../Guide.html">Back to the guide</a><a href="#debut">Top of page ↑</a></footer>
+</div>
+<!--mesure-->
+<section class="experiment" id="fluidite" aria-labelledby="titreMesure">
+<h4 id="titreMesure">Compare Fluidity</h4>
+<p>The bars indicate the image changes presented per second, on a scale of 0 to 60. Both modes use the same route.</p>
+<div class="tabs" role="group" aria-label="Comparative scene"></div>
+<div aria-live="polite"><p data-cadence></p></div>
+<p class="note">Interpolation creates images between the game's. It leaves its speed intact. The 95th percentile gives time that 95% of intervals do not exceed. A lower value indicates less waiting on slow images.</p>
+</section>
+<!--mesure-->
+<script>
+const groups=Array.from(document.querySelectorAll('.measure'));
+const tabs=document.querySelector('.tabs');
+groups.forEach((g,i)=>{
+  const b=document.createElement('button');
+  b.type='button';b.textContent=g.getAttribute('aria-label');
+  b.setAttribute('aria-controls',g.id);b.setAttribute('aria-pressed',String(i===0));
+  g.hidden=i!==0;g.querySelector('h4').hidden=true;
+  b.addEventListener('click',()=>{
+    groups.forEach((s,j)=>{s.hidden=i!==j;tabs.children[j].setAttribute('aria-pressed',String(i===j));});
+  });
+  tabs.append(b);
+});
+const heads=Array.from(document.querySelectorAll('article h2')),items=document.querySelectorAll('nav a:not(.raccourci)');
+function current(){
+  const n=Math.max(0,heads.filter(h=>h.getBoundingClientRect().top<=100).length-1);
+  items.forEach((a,i)=>i===n?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+}
+current();addEventListener('scroll',current,{passive:true});
+</script>
+</body>
+</html>

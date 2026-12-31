@@ -1,0 +1,71 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 45
+hold cright 199
+wait 54
+shot chemin
+hold cup 117
+wait 79
+shot rue
+wait 104
+shot angle
+hold cright 151
+wait 33
+shot rencontre
+until preparation_combat 540
+wait 91
+shot debut3
+click 342 173 12
+wait 100
+shot dispo3
+wait 60
+click 40 177 12
+wait 137
+shot sac3
+wait 50
+shot liste3
+click 190 96 12
+wait 57
+shot burger
+wait 28
+click 370 177 12
+wait 113
+shot donner
+wait 33
+wait 52
+shot choixBurger
+click 177 175 11
+wait 91
+shot retourSac
+click 190 135 12
+wait 68
+shot hotdog
+click 364 179 12
+wait 89
+shot soin2
+click 243 51 10
+wait 207
+shot sort
+wait 134
+shot vie
+wait 142
+shot vit
+until victoire 4000
+wait 64
+shot gagne
+click 217 116 11
+wait 703
+shot prix
+wait 98
+quit

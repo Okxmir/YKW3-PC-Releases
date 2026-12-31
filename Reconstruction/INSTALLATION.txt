@@ -1,0 +1,131 @@
+YO-KAI WATCH 3  /  WINDOWS x64  /  FULL HD
+European editions • 1920 × 1080 • Single screen 16:9
+
+PREMIÈRE PARTIE
+
+1. If the game is already installed, go to step 2. Otherwise, extract the ZIP
+   Integer in a new folder that can be written on an NTFS disk.
+   Schedule 42 Gio free in addition to the ZIP, your copy of the game and folder
+   source packs. Keep both programs together, DLLs, HD and
+   Tools. The Windows program is already compiled. No tools to install
+   to build it before playing.
+
+2. Open Configurer.exe. In "Play", choose your language. If your copy
+   personal is not found, click on "Add game...".
+   the legible file of this edition. It can stay next to the folder
+   YoKaiWatch3. The panel recognizes its contents, even if the file name
+   lists several languages.
+
+   English ALZF 00040000001D6900 English ALZP 00040000001D6800
+   Italiano ALZI 00040000001D6B00 Español ALZS 00040000001D6C00
+   Deutsch ALZD 00040000001D6A00
+
+3. Click on "Install and play" or, if the pack is present, "Play".
+   The ZIP contains the common program and HD base. Only the five
+   files of the selected language are recovered and checked at first
+   The game takes the texts and voices.
+   in your copy of this edition. In case of interruption, restart the same
+   installation to resume the transfer.
+
+4. In "Image", keeps Single screen, Full screen, HD Textures and
+   HD Cinematics. After the first configuration, YoKaiWatch3.exe
+   opens directly the last saved edition. To change
+   language, quit the game and go back to "Play" in Configurer.exe.
+   Each edition keeps its own backups. Find your part in
+   choose your language again. Installed packages remain available.
+
+OÙ TROUVER LE PACK HD
+
+On this PC, the panel finds D:\YoKaiWatch3-1080p\Packs Automatically.
+To move a single language, keep the file Catalogue-HD.txt in
+Packs and the desired subfolder, for example Packs\fr for French.
+Place Packs next to the YoKaiWatch3 folder or indicates its location via
+"Play" then "Source of packs". Leave this field empty to return to the
+automatic detection. For a private HTTPS server already configured, indicates
+The address of the Packs folder. No public address is pre-installed.
+
+The local copy works offline. The ZIP does not contain any file
+.3ds, no backup, no language pack. Keep it all in private.
+The "Guide" button opens the illustrated guide on your PC.
+
+COMMANDES PAR DÉFAUT
+
+                            Clavier AZERTY     Xbox        PlayStation
+Move Z Q S D Stick G Stick G
+Navigation Cross Dir. Cross Dir.
+A Validate K B Circle
+B Return J A Cross
+X Yo-kai Pad I Y Triangle
+Y Watch U X Square
+L / R                       A / E             LB / RB     L1 / R1
+ZL / ZR                     1 / 3             LT / RT     L2 / R2
+Break Enter Menu Options
+Selection Back View Create
+
+The letters displayed in the game keep the position of the 3DS keys.
+On a QWERTY keyboard, uses W A S D to walk and Q/E for L/R.
+The "Commands" tab allows you to change the keys and reverse the
+front buttons. First closes the part to apply the settings.
+
+With the mouse, click directly on the buttons of the game. Keep clicking
+left to drag or draw a figure. The right click is used for the return.
+At the controller, aim with the right stick and press R3 to touch.
+In exploration, the available actions are grouped under the watch.
+Use the button near the zoom to enlarge the map.
+F11 alternates full screen and window.
+F12 records a capture with the layout information.
+
+LOUPE ET ÉPINGLES
+
+With the magnifying glass, click on the detail to examine or drag the eye.
+Let the circle fill itself. The left stick also controls the magnifying glass.
+When Target is available in combat, click on the enemy to pin.
+To aim without throwing, slide the sight and then release. Click on
+new to launch. At the controller, aim with the left stick and confirm
+Remove Pin removes pin. Back closes targeting.
+
+QUÊTES ET CHOIX
+
+In Quests, select your quest, then Nav and Yes.
+Click Switch near zoom to move from quest to history.
+The headband indicates the active target. A blue flag signals a quest.
+For the choice of Sushi or Tempura, click on the dish or select it
+with left and right (cross or left stick), then valid with A of the game.
+
+PROTÉGER TA PARTIE
+
+Backup in Yo-kai Pad's journal when the game offers it.
+confirmation before leaving. A backup copy is made at the
+launch if a backup exists. It does not contain the progression
+made since the last backup in the game.
+
+The settings, games and logs are in the data folder next to the game.
+To change disk, close both programs and copy the folder of
+game, including Donations. At the next launch, check the way to
+your cartridge in Configurer.exe. Don't decompress anything on an active part.
+
+EN CAS DE DIFFICULTÉ
+
+• To touch an element of the game, aim with the right stick and press R3.
+• If you find the details too accentuated, uncheck "Adaptive Neckness".
+  Active "Anti-Crenelage 3D" guard to smooth the contours of characters.
+  In case of a slowdown on another graphic card, disable this
+  option and restart the game to compare.
+• If movements appear to be split, cut the fluidity to 60 frames/s.
+  This option is turned off at the start. Many scenes turn to 30.
+• If the language pack is missing, check "Source of packages" and choose
+  "Install and play". If a DLL is missing, extract the ZIP into a folder
+  new. N
+  .NET Framework 4.8 for the panel is required on another PC.
+• Open Configurer.exe and select "Files" then "Check". You can
+  cancel control at any time. It compares installed files
+  with SHA256SUMS.txt. It keeps backups and settings as they are.
+  The same control is available in PowerShell with .\Tools\Verify.ps1
+  If your local strategy allows it.
+
+Guide.html contains game captures and take-over tips.
+Documentation\RAPPORT.html group the results and limits of the tests.
+"Comparing fluidity" allows you to see the measurements with and without interpolation.
+The same report is available in text format in Documentation\RAPPORT.md.
+Fabrication.zip contains the appropriate sources and reconstruction guide
+Reconstruction\REBUILD.md. Don't pull it out of the game file.

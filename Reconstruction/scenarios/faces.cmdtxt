@@ -1,0 +1,183 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 230
+shot exterieur
+hold cdown 56
+wait 22
+shot marche1
+hold cright 102
+wait 22
+shot marche2
+wait 30
+hold a 12
+wait 140
+shot destination
+wait 80
+hold cup 7
+wait 41
+shot visiter
+click 214 96 12
+wait 145
+shot recompense
+wait 1
+shot livre0
+wait 2
+shot livre1
+wait 1
+shot livre2
+wait 2
+shot livre3
+wait 1
+shot livre4
+wait 2
+shot livre5
+wait 1
+shot livre6
+wait 2
+shot livre7
+wait 1
+shot livre8
+wait 2
+shot livre9
+wait 1
+shot livre10
+wait 2
+shot livre11
+wait 1
+shot livre12
+wait 2
+shot livre13
+wait 1
+shot livre14
+wait 2
+shot livre15
+wait 1
+shot livre16
+wait 2
+shot livre17
+wait 2
+shot vignette0
+wait 1
+shot vignette1
+wait 2
+shot vignette2
+wait 1
+shot vignette3
+wait 2
+shot vignette4
+wait 1
+shot vignette5
+wait 2
+shot vignette6
+wait 1
+shot vignette7
+wait 2
+shot vignette8
+wait 1
+shot vignette9
+click 210 203 12
+wait 380
+shot decouverte
+wait 74
+hold a 10
+wait 85
+hold a 10
+wait 85
+shot actions2
+sprite 0 36de8ba0a39c1b3a 380 221 24 13 186
+shot souple
+wait 2
+shot nate0
+wait 1
+shot nate1
+wait 2
+shot nate2
+wait 1
+shot nate3
+wait 2
+shot nate4
+wait 1
+shot nate5
+wait 2
+shot nate6
+wait 1
+shot nate7
+wait 2
+shot nate8
+wait 1
+shot nate9
+wait 2
+shot nate10
+wait 1
+shot nate11
+wait 2
+shot nate12
+wait 1
+shot nate13
+wait 2
+shot nate14
+wait 1
+shot nate15
+wait 2
+shot nate16
+wait 1
+shot nate17
+sprite 1 04c17a6efd110441 268 203 44 34 170
+shot retrait
+wait 9
+shot stable
+sprite 1 04c17a6efd110441 264 200 48 37 170
+shot retour
+wait 7
+shot normal
+click 401 20 11
+wait 59
+until dialogue 540
+wait 33
+shot actions4
+sprite 0 36de8ba0a39c1b3a 380 221 24 13 186
+shot bas
+wait 2
+shot jiba0
+wait 1
+shot jiba1
+wait 2
+shot jiba2
+wait 1
+shot jiba3
+wait 2
+shot jiba4
+wait 1
+shot jiba5
+wait 2
+shot jiba6
+wait 1
+shot jiba7
+wait 2
+shot jiba8
+wait 1
+shot jiba9
+wait 2
+shot jiba10
+wait 1
+shot jiba11
+wait 22
+shot suite
+wait 46
+shot soeur
+wait 37
+quit

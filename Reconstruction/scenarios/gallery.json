@@ -1,0 +1,450 @@
+[
+  {
+    "nom": "icone",
+    "essai": "illustrations",
+    "image": "boxicon",
+    "titre": "Icône du jeu",
+    "legende": ""
+  },
+  {
+    "nom": "titre",
+    "essai": "frNeuf163",
+    "image": "titre",
+    "titre": "Écran titre",
+    "legende": "Choisis « Nouvelle partie » pour commencer. Après une sauvegarde, sélectionne ta partie dans le journal."
+  },
+  {
+    "nom": "panneau",
+    "essai": "accueil163",
+    "image": "fr",
+    "titre": "Choisir une langue",
+    "legende": "Le bouton indique la taille à récupérer ou « HD installé ». Seul le pack choisi est installé. Chaque langue garde sa propre partie."
+  },
+  {
+    "nom": "reglages",
+    "essai": "controle163",
+    "image": "affichage",
+    "titre": "Régler l’image",
+    "legende": "Garde le plein écran et la composition sur écran unique. Ferme ta partie avant de modifier les réglages."
+  },
+  {
+    "nom": "commandes-fr",
+    "essai": "frHud163",
+    "image": "debut",
+    "titre": "Les commandes en exploration",
+    "legende": "Radar change le cadran en haut à droite. Chercher ouvre la loupe. Le bouton violet ouvre le Yo-kai Pad. Les trois raccourcis se trouvent en bas à droite."
+  },
+  {
+    "nom": "montre-fr",
+    "essai": "frHud163",
+    "image": "montre",
+    "titre": "Lire l’heure",
+    "legende": "Clique de nouveau sur le premier bouton pour retrouver le radar. L’aiguille et la météo suivent ta partie."
+  },
+  {
+    "nom": "pad-fr",
+    "essai": "frPad163",
+    "image": "aide",
+    "titre": "Le Yo-kai Pad en français",
+    "legende": "La ligne en bas décrit l’application sélectionnée. Utilise les flèches latérales pour changer de page."
+  },
+  {
+    "nom": "wanted-fr",
+    "essai": "frAvis163",
+    "image": "avis",
+    "titre": "Yo-kai Wanted",
+    "legende": "Cette partie de test a débloqué l’application. Une fois disponible dans ta partie, sélectionne l’affiche dans le Pad. Les flèches latérales servent à changer de page."
+  },
+  {
+    "nom": "medallium-fr",
+    "essai": "frMedaille163",
+    "image": "ami",
+    "titre": "Parcourir le Médallium",
+    "legende": "Choisis une médaille pour voir la fiche de son Yo-kai. Le nom de ton ami apparaît à gauche et le titre du Médallium à droite."
+  },
+  {
+    "nom": "sans-pack",
+    "essai": "sansCafe163",
+    "image": "amieB",
+    "titre": "Textures d’origine",
+    "legende": ""
+  },
+  {
+    "nom": "avec-pack",
+    "essai": "avecCafe163",
+    "image": "amieB",
+    "titre": "Textures HD",
+    "legende": ""
+  },
+  {
+    "nom": "applications",
+    "essai": "applis163",
+    "image": "aide",
+    "titre": "Utiliser le Yo-kai Pad",
+    "legende": "Sélectionne une application, puis valide avec A. Les deux gâchettes et les flèches permettent de changer de page."
+  },
+  {
+    "nom": "amis",
+    "essai": "amisPad163",
+    "image": "spots",
+    "titre": "Voir son équipe",
+    "legende": "Le panneau de gauche garde les trois alliés, leurs niveaux et leurs points de vie. Utilise la flèche à gauche de la grille pour revenir à la première page."
+  },
+  {
+    "nom": "quartier",
+    "essai": "ville163",
+    "image": "debut",
+    "titre": "Se repérer",
+    "legende": "Le cadre du quartier reste en bas à gauche pendant la course. Le plan suit tes déplacements. Le cadran et les trois raccourcis restent à droite."
+  },
+  {
+    "nom": "ville",
+    "essai": "ville163",
+    "image": "carte",
+    "titre": "Carte de St. Peanutsburg",
+    "legende": "Ouvre Map pour voir la ville. Déplace le curseur vertical pour zoomer sur le quartier et utilise les flèches pour le parcourir."
+  },
+  {
+    "nom": "ville-fr",
+    "essai": "frVille163",
+    "image": "carte",
+    "titre": "Pistachsburg en français",
+    "legende": "Le ruban de la ville reste à gauche, au-dessus du quartier. Déplace le curseur de zoom pour t’approcher d’une rue."
+  },
+  {
+    "nom": "gare",
+    "essai": "japon163",
+    "image": "grande",
+    "titre": "Plan de Sparkopolis",
+    "legende": "Le nom du quartier et l’échelle restent à gauche. Le repère du personnage se lit sur la grande carte à droite."
+  },
+  {
+    "nom": "park",
+    "essai": "parc163",
+    "image": "carteD",
+    "titre": "Repérer un objectif",
+    "legende": "Dans le parc de Northbeech, cherche l’épingle rouge au-dessus du sentier. Les noms sont décalés pour garder le repère visible."
+  },
+  {
+    "nom": "ferry",
+    "essai": "ferry163",
+    "image": "plan",
+    "titre": "Trouver le chemin du port",
+    "legende": "L’épingle du ferry et la flèche du personnage occupent deux bords opposés de la mini-carte. Le niveau de détail s’adapte à leur distance."
+  },
+  {
+    "nom": "stopover",
+    "essai": "navire163",
+    "image": "steamer",
+    "titre": "Sur le quai de Northbeech",
+    "legende": "Le point d’exclamation indique à qui parler. Il laisse le nom du navire et le panneau de la passerelle visibles."
+  },
+  {
+    "nom": "pieces",
+    "essai": "roue163",
+    "image": "pivoteB",
+    "titre": "Choisir une pièce",
+    "legende": "La fiche de gauche présente les lots ou le détail de la pièce. Utilise Switch pour changer de fiche, puis sélectionne une pièce dans la grille à droite."
+  },
+  {
+    "nom": "tirage",
+    "essai": "roue163",
+    "image": "tirage",
+    "titre": "Lancer la roue",
+    "legende": "Le Crank-a-Kai demande de sauvegarder avant de jouer. Confirme seulement si tu souhaites utiliser cette pièce et enregistrer ta partie."
+  },
+  {
+    "nom": "lunch",
+    "essai": "plats163",
+    "image": "attMenu",
+    "titre": "Sushi ou Tempura",
+    "legende": "Clique sur le plat de ton choix. À la manette, utilise gauche ou droite puis valide."
+  },
+  {
+    "nom": "mission",
+    "essai": "plats163",
+    "image": "mission3",
+    "titre": "Les quêtes de la ville",
+    "legende": "L’encadré d’aide et la carte partagent le même écran. Les indications du jeu restent visibles pendant la leçon."
+  },
+  {
+    "nom": "quete",
+    "essai": "pizza163",
+    "image": "dossiers",
+    "titre": "Le journal des quêtes",
+    "legende": "Sélectionne une quête, puis choisis Nav. pour afficher le chemin et ton prochain objectif."
+  },
+  {
+    "nom": "bascule",
+    "essai": "pizza163",
+    "image": "priorite",
+    "titre": "Changer d’objectif",
+    "legende": "Clique sur Permuter (Switch en anglais) pour changer de mission. Le bandeau du bas et le fanion de la carte indiquent l’objectif actif."
+  },
+  {
+    "nom": "dialogue",
+    "essai": "sourires163",
+    "image": "actions2",
+    "titre": "Suivre un dialogue",
+    "legende": "Clique sur la bulle pour avancer. La petite flèche en haut à droite permet le défilement automatique quand il est proposé."
+  },
+  {
+    "nom": "obtention",
+    "essai": "actualites163",
+    "image": "texte",
+    "titre": "Obtenir le Medallium",
+    "legende": "La couleur verte indique le nom de l’objet obtenu. Une fois le message complet, valide avec A."
+  },
+  {
+    "nom": "annonce",
+    "essai": "actualites163",
+    "image": "nouvellesH",
+    "titre": "Répondre à une question",
+    "legende": "Les réponses apparaissent au-dessus de la conversation. Le bouton orange indique ton choix. Clique dessus ou utilise les directions et A."
+  },
+  {
+    "nom": "annonce-fr",
+    "essai": "frAnnonces163",
+    "image": "nouvellesH",
+    "titre": "Répondre en français",
+    "legende": "Choisis une réponse avec les flèches puis valide. Tu peux aussi cliquer directement sur ton choix."
+  },
+  {
+    "nom": "obtention-fr",
+    "essai": "frAnnonces163",
+    "image": "texte",
+    "titre": "Obtenir le Médallium",
+    "legende": "Le cadre s’ouvre sous le livre. Appuie sur la touche de validation pour poursuivre."
+  },
+  {
+    "nom": "sourire",
+    "essai": "sourires163",
+    "image": "actions4",
+    "titre": "Suivre les expressions",
+    "legende": "Les yeux et la bouche du personnage bougent sans déplacer son portrait. Le curseur dans la bulle indique que tu peux avancer."
+  },
+  {
+    "nom": "combat",
+    "essai": "soin163",
+    "image": "dispo3",
+    "titre": "En combat",
+    "legende": "Choisis une action à gauche ou déplace une médaille sur la grille à droite. Les jauges de l’équipe occupent le bas de l’écran."
+  },
+  {
+    "nom": "loupe",
+    "essai": "epingle163",
+    "image": "viseBal",
+    "titre": "Chercher avec la loupe",
+    "legende": "Clique sur le détail qui t’intrigue ou guide la loupe avec le stick gauche. Maintiens le cercle sur ta découverte le temps que la jauge se remplisse."
+  },
+  {
+    "nom": "targeting",
+    "essai": "epingle163",
+    "image": "repriseTir",
+    "titre": "Épingler un adversaire",
+    "legende": "Dans Target, vise en glissant ou avec le stick gauche. Clique pour lancer l’épingle. Sélectionne Remove Pin pour la retirer, ou Back pour revenir au combat."
+  },
+  {
+    "nom": "objet",
+    "essai": "soin163",
+    "image": "burger",
+    "titre": "Utiliser un objet",
+    "legende": "Sélectionne un objet, puis un allié ou un adversaire. Vérifie le résumé en bas avant de confirmer."
+  },
+  {
+    "nom": "technique",
+    "essai": "combat163",
+    "image": "pivot",
+    "titre": "Charger une Âmultime",
+    "legende": "Pour Spin!, maintiens le clic au-dessus du cercle à gauche et fais tourner le curseur. À la manette, utilise le stick droit et maintiens R3."
+  },
+  {
+    "nom": "victoire",
+    "essai": "combat163",
+    "image": "final",
+    "titre": "Terminer un combat",
+    "legende": "Attends la fin de l’animation et confirme la victoire pour voir les récompenses."
+  },
+  {
+    "nom": "gains",
+    "essai": "combat163",
+    "image": "bilan",
+    "titre": "Consulter ses gains",
+    "legende": "Les gains d’expérience, l’argent et les objets apparaissent à droite. Valide avec A pour continuer."
+  },
+  {
+    "nom": "medallium",
+    "essai": "medailleAmie163",
+    "image": "ami",
+    "titre": "Feuilleter le Medallium",
+    "legende": "Sélectionne un Yo-kai dans la liste. Consulte sa fiche et choisis Look pour examiner le modèle en 3D."
+  },
+  {
+    "nom": "modele",
+    "essai": "medailleAmie163",
+    "image": "modele",
+    "titre": "Examiner un Yo-kai",
+    "legende": "Clique sur les flèches pour faire tourner le modèle. Le zoom se règle à droite. Clique sur Medal pour voir la médaille, puis sur Yo-kai pour revenir au modèle."
+  },
+  {
+    "nom": "marchand",
+    "essai": "caisse163",
+    "image": "deux",
+    "titre": "Acheter en boutique",
+    "legende": "Règle la quantité avec les touches + et −. Vérifie le total avant de valider."
+  },
+  {
+    "nom": "tutoriel",
+    "essai": "cours163",
+    "image": "colFin",
+    "titre": "Consulter une astuce",
+    "legende": "L’illustration, le titre et les explications sont réunis sur une page."
+  },
+  {
+    "nom": "film",
+    "essai": "opening163",
+    "image": "fin",
+    "titre": "Cinématiques",
+    "legende": "Le jeu garde la piste audio et commande la lecture. Les paroles se lisent sur le fond assombri en bas de l’image."
+  },
+  {
+    "nom": "meal",
+    "essai": "repas163",
+    "image": "intrus",
+    "titre": "Réussir un repas",
+    "legende": "Clique sur le cercle quand la lumière rejoint la lettre. Les commandes du bas restent actives. Un visiteur peut faire apparaître X."
+  },
+  {
+    "nom": "resultat",
+    "essai": "repas163",
+    "image": "stable",
+    "titre": "Lire le score du repas",
+    "legende": "Le jeu affiche ton score et les gouttes gagnées. Le résultat varie en fonction de tes actions."
+  },
+  {
+    "nom": "hero",
+    "essai": "choix163",
+    "image": "fille",
+    "titre": "Choisir une histoire",
+    "legende": "Sélectionne le portrait de Nate à gauche ou celui de Hailey à droite. Confirme avec Select, en bas à droite."
+  },
+  {
+    "nom": "relay",
+    "essai": "relais163",
+    "image": "options",
+    "titre": "Sauvegarder chez Eyepo",
+    "legende": "Choisis Diary en haut à gauche, puis Select. Confirme et attends le message de fin. Swap Yo-kai permet de revoir l’équipe."
+  },
+  {
+    "nom": "changement",
+    "essai": "relais163",
+    "image": "autreB",
+    "titre": "Changer de héros",
+    "legende": "Choisis le portrait de l’autre héros chez Eyepo. Vérifie son équipe et le lieu d’arrivée. Clique sur Switch pour le rejoindre ou sur Back pour revenir."
+  },
+  {
+    "nom": "sans-carte",
+    "essai": "sansCarte163",
+    "image": "carte",
+    "titre": "Carte d’origine",
+    "legende": ""
+  },
+  {
+    "nom": "avec-carte",
+    "essai": "avecCarte163",
+    "image": "carte",
+    "titre": "Carte HD",
+    "legende": ""
+  },
+  {
+    "nom": "sans-film",
+    "essai": "sansFilm163",
+    "image": "milieu",
+    "titre": "Séquence d’origine",
+    "legende": ""
+  },
+  {
+    "nom": "avec-film",
+    "essai": "opening163",
+    "image": "milieu",
+    "titre": "Séquence HD",
+    "legende": ""
+  },
+  {
+    "nom": "sans-pad",
+    "essai": "sansPad163",
+    "image": "aide",
+    "titre": "Yo-kai Pad d’origine",
+    "legende": ""
+  },
+  {
+    "nom": "avec-pad",
+    "essai": "applis163",
+    "image": "aide",
+    "titre": "Yo-kai Pad HD",
+    "legende": ""
+  },
+  {
+    "nom": "sans-livre",
+    "essai": "sansLivre163",
+    "image": "texte",
+    "titre": "Medallium d’origine",
+    "legende": ""
+  },
+  {
+    "nom": "avec-livre",
+    "essai": "actualites163",
+    "image": "texte",
+    "titre": "Medallium HD",
+    "legende": ""
+  },
+  {
+    "nom": "sans-score",
+    "essai": "sansScore163",
+    "image": "stable",
+    "titre": "Résultat du repas d’origine",
+    "legende": ""
+  },
+  {
+    "nom": "avec-score",
+    "essai": "repas163",
+    "image": "stable",
+    "titre": "Résultat du repas HD",
+    "legende": ""
+  },
+  {
+    "nom": "repas-fr",
+    "essai": "frNeuf163",
+    "image": "score",
+    "titre": "Le repas en français",
+    "legende": "Les titres et les indicateurs du repas suivent la langue choisie. Le score reste celui de ta partie."
+  },
+  {
+    "nom": "dialogue-fr",
+    "essai": "frNeuf163",
+    "image": "famille2",
+    "titre": "Dialogue en français",
+    "legende": "La flèche animée indique que tu peux passer à la suite. Valide ou clique pour continuer."
+  },
+  {
+    "nom": "dialogue-it",
+    "essai": "itDebut163",
+    "image": "famille2",
+    "titre": "Dialogue en italien",
+    "legende": "Pour passer à cette édition, choisis Italiano dans Jeu. Le panneau reconnaît la cartouche ALZI."
+  },
+  {
+    "nom": "repas-es",
+    "essai": "esNeuf163",
+    "image": "score",
+    "titre": "Le repas en espagnol",
+    "legende": "La cartouche ALZS fournit les textes espagnols et active le générique de cette édition."
+  },
+  {
+    "nom": "repas-de",
+    "essai": "deNeuf163",
+    "image": "score",
+    "titre": "Le repas en allemand",
+    "legende": "La version allemande utilise les images et les voix de la cartouche ALZD."
+  }
+]

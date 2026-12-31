@@ -1,0 +1,173 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 41
+hold y 12
+wait 163
+shot base
+wait 24
+hold cleft 6
+wait 59
+shot jauge
+wait 65
+shot observe1
+wait 82
+shot observe2
+wait 90
+shot observe3
+wait 137
+shot trouve
+wait 164
+shot quitteLoupe
+wait 41
+click 217 214 12
+wait 212
+shot epigerien
+wait 42
+hold cdown 18
+wait 25
+shot adversaire1
+wait 18
+hold cleft 27
+wait 25
+shot adversaire2
+wait 18
+hold cup 12
+wait 25
+shot adversaire3
+wait 18
+hold a 12
+wait 148
+shot rencontreK
+wait 149
+shot duel
+wait 36
+hold start 12
+wait 94
+click 210 198 12
+wait 105
+click 146 168 12
+wait 391
+shot invocation
+wait 57
+hold start 12
+wait 94
+click 210 198 12
+wait 105
+click 146 168 12
+wait 543
+shot discussion
+wait 57
+hold start 12
+wait 94
+click 210 198 12
+wait 105
+click 146 168 12
+wait 591
+shot debutA
+wait 57
+wait 214
+shot debutB
+wait 37
+click 203 174 11
+wait 148
+shot pret
+wait 294
+shot lecon
+wait 118
+hold a 10
+wait 206
+shot a1
+wait 22
+hold a 10
+wait 206
+shot a2
+wait 22
+hold a 10
+wait 206
+shot a3
+wait 22
+hold a 10
+wait 206
+shot a4
+wait 22
+hold a 10
+wait 206
+shot a5
+wait 22
+hold a 10
+wait 206
+shot a6
+wait 22
+wait 57
+shot finDoc
+wait 35
+hold a 12
+wait 13
+until combat 200
+wait 18
+shot boutons
+wait 16
+click 42 98 11
+wait 42
+shot selection
+wait 29
+click 374 132 10
+wait 41
+shot pouvoir
+wait 54
+shot cat
+wait 27
+orbit 382 495 171 23 2
+shot pivot
+wait 3
+orbit 382 495 171 23 2
+shot mouvement
+wait 3
+orbit 382 495 171 23 26
+shot chargeX
+wait 9
+shot magieX
+wait 12
+shot magieY
+until attaque 615
+wait 23
+shot impact
+wait 88
+shot effet
+wait 163
+shot gain
+wait 198
+shot suiteGain
+until victoire 2000
+wait 88
+shot final
+wait 41
+click 215 127 12
+wait 182
+shot recompense
+wait 182
+shot butin
+wait 120
+shot bilan
+wait 31
+click 401 225 12
+wait 147
+shot gagne
+wait 152
+shot retour
+wait 75
+quit

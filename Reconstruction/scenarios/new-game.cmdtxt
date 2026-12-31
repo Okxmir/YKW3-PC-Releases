@@ -1,0 +1,183 @@
+wait 142
+shot ident
+wait 343
+shot film
+wait 45
+hold a 10
+wait 485
+until titre 640
+shot titre
+wait 22
+click 130 180 14
+until journal 512
+wait 127
+shot menu
+wait 22
+click 216 85 12
+wait 200
+shot choix
+wait 22
+hold a 12
+wait 130
+shot names
+wait 22
+hold a 12
+wait 110
+shot input
+wait 22
+click 257 120 9
+wait 12
+click 208 104 9
+wait 12
+click 354 120 9
+wait 12
+click 273 104 9
+wait 12
+shot saisie
+wait 22
+click 372 208 9
+wait 115
+shot valid
+wait 22
+hold a 12
+wait 110
+click 322 104 9
+wait 12
+click 208 104 9
+wait 12
+click 338 104 9
+wait 12
+click 224 120 9
+wait 12
+click 273 104 9
+wait 12
+click 273 137 9
+wait 12
+shot hailey
+wait 22
+click 372 208 9
+wait 105
+shot noms
+wait 22
+click 210 222 10
+wait 90
+shot confirmer
+wait 22
+hold a 12
+wait 130
+shot pub
+wait 22
+hold a 12
+wait 90
+shot choice
+wait 22
+hold a 12
+wait 110
+shot letsgo
+wait 250
+shot suite
+wait 325
+shot histoire
+wait 22
+hold a 10
+wait 145
+shot avis1
+wait 22
+hold a 12
+wait 172
+shot avis2
+wait 22
+hold a 9
+wait 160
+shot avis3
+wait 22
+hold a 12
+wait 400
+shot terre
+wait 343
+shot ville
+wait 35
+hold start 13
+wait 88
+shot pause
+wait 26
+hold down 10
+wait 22
+hold a 12
+wait 130
+shot passer
+wait 220
+shot episode
+wait 35
+hold left 12
+wait 22
+hold a 12
+wait 165
+shot skipped
+wait 330
+shot repas
+wait 26
+hold a 12
+wait 148
+shot consigne
+wait 24
+hold a 12
+wait 115
+shot plat
+wait 28
+hold a 12
+wait 270
+shot joue
+wait 630
+shot mange
+wait 1200
+shot suite2
+wait 1860
+shot fin
+wait 615
+shot score
+wait 25
+hold a 12
+wait 75
+shot faim
+wait 200
+shot politesse
+wait 110
+shot famille
+wait 240
+shot famille2
+wait 440
+shot famille3
+wait 245
+shot famille4
+wait 45
+click 210 211 12
+wait 95
+shot lire
+wait 30
+hold start 12
+wait 70
+shot restoPause
+wait 30
+hold down 10
+wait 23
+hold a 12
+wait 67
+shot restoOption
+wait 27
+hold left 11
+wait 22
+hold a 12
+wait 160
+shot restoFin
+wait 310
+shot restoSuite
+wait 230
+shot restoApres
+wait 150
+shot avion1
+wait 230
+shot avion2
+wait 250
+shot avion3
+quit

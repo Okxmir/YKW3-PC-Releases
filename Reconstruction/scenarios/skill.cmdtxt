@@ -1,0 +1,120 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 94
+shot vue
+wait 45
+hold cup 28
+wait 25
+wait 18
+hold cleft 67
+wait 25
+shot est2
+wait 18
+hold cleft 89
+wait 25
+shot est3
+wait 18
+hold cup 26
+wait 25
+shot broc1
+wait 18
+hold cleft 45
+wait 25
+wait 18
+hold cleft 48
+wait 25
+wait 18
+wait 61
+hold cup 21
+wait 25
+wait 18
+hold cleft 51
+wait 25
+shot flanc2
+wait 18
+hold cleft 34
+wait 25
+wait 18
+hold cup 22
+wait 25
+wait 18
+hold cleft 40
+wait 25
+shot alley2
+wait 18
+hold cleft 45
+wait 25
+wait 18
+hold cup 55
+wait 25
+shot coin1
+wait 18
+hold cleft 56
+wait 25
+wait 18
+hold cup 26
+wait 25
+shot coin3
+wait 18
+hold cleft 82
+wait 25
+wait 18
+hold cleft 97
+wait 25
+shot junk2
+wait 18
+hold cleft 91
+wait 25
+shot junk3
+wait 18
+
+wait 115
+until preparation_combat 400
+wait 125
+shot rassemble
+wait 199
+shot competence
+wait 152
+shot suite
+wait 249
+shot aptitudes
+wait 223
+shot rassemble2
+wait 32
+click 203 174 12
+wait 248
+shot confettisEntree
+wait 224
+shot confettisEquipe
+until victoire 5100
+wait 65
+shot confettisTriomphe
+click 218 116 11
+wait 743
+shot confettisArgent
+wait 73
+hold a 12
+wait 132
+shot confettisSuivant
+wait 120
+shot confettisRencontre
+advance 1 a73afb9e2c782c0d 152 112 16 16 3750
+until exploration 650
+wait 52
+shot confettisFin
+wait 83
+quit

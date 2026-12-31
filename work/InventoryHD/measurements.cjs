@@ -1,0 +1,10 @@
+const {read,assert}=require('./native.cjs'),a=read('Inventaire-original'),b=read('Inventaire-HD')
+console.log(require('../PadTrioHD/qa.cjs').error(a,b))
+const [bias,mae,iou]=require('../PadTrioHD/qa.cjs').error(a,b)
+assert(+iou>=.99)
+assert(b.width===224&&b.height===224)
+const pixels=read('Inventaire-pixels')
+assert(pixels.width===448&&pixels.height===448)
+for(let y=0;y<448;++y)for(let x=0;x<448;++x)assert.equal(pixels.data.readUInt32LE((448*y+x)*4),a.data.readUInt32LE(((y>>3)*56+(x>>3))*4))
+console.log("Native zoom, dimensions and silhouette OK")
+

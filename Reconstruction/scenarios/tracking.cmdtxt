@@ -1,0 +1,94 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 35
+hold x 12
+wait 162
+shot appB
+click 342 83 11
+wait 94
+wait 85
+shot cleB
+wait 33
+click 342 83 12
+wait 124
+shot dossiers
+wait 33
+expand
+wait 45
+shot dossiersRef
+wait 37
+expand
+wait 66
+shot dossiersStable
+click 210 219 12
+wait 127
+shot triQuete
+wait 22
+click 210 219 12
+wait 127
+shot retourTri
+wait 33
+click 266 102 11
+wait 103
+shot choix2
+wait 24
+click 228 100 11
+wait 103
+shot choix1
+wait 44
+click 397 222 11
+wait 126
+shot navigation
+wait 33
+expand
+wait 45
+shot navigationRef
+wait 37
+expand
+wait 66
+shot navigationStable
+click 151 166 12
+wait 148
+shot accord
+wait 140
+hold b 12
+wait 138
+shot sortie
+hold b 12
+wait 160
+shot destination
+wait 164
+click 28 221 12
+wait 148
+shot trace
+wait 133
+wait 33
+click 125 143 12
+wait 136
+shot histoire
+wait 45
+click 126 143 12
+wait 147
+shot priorite
+wait 55
+wait 35
+click 102 194 11
+wait 146
+shot plan
+wait 33
+hold b 12
+wait 157
+shot pret
+wait 65
+quit

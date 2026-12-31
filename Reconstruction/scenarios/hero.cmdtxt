@@ -1,0 +1,45 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+wait 190
+wait 148
+wait 65
+wait 127
+shot choix
+click 376 128 12
+wait 94
+shot fille
+wait 54
+click 388 219 12
+wait 133
+wait 85
+shot stableF
+click 282 165 12
+wait 94
+shot annuleF
+wait 66
+click 53 130 12
+wait 100
+shot garcon
+click 388 219 12
+wait 164
+wait 121
+shot validerN
+click 157 166 12
+wait 475
+shot maison
+until dialogue 720
+wait 33
+shot discussion
+wait 60
+quit

@@ -1,0 +1,76 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 94
+wait 45
+hold cdown 104
+wait 25
+wait 18
+hold cdown 128
+wait 25
+wait 18
+hold cdown 125
+wait 25
+shot sud3
+wait 18
+hold cdown 163
+wait 25
+wait 18
+hold cdown 132
+wait 25
+shot rue2
+wait 18
+hold cdown 116
+wait 25
+wait 18
+hold cdown 133
+wait 25
+wait 18
+hold cdown 119
+wait 25
+shot gare1
+wait 18
+hold cdown 121
+wait 25
+wait 18
+hold cdown 96
+wait 25
+wait 18
+hold cup 25
+wait 25
+wait 18
+hold cleft 69
+wait 25
+wait 18
+hold cdown 96
+wait 25
+shot vert3
+wait 18
+hold cdown 100
+wait 25
+wait 18
+hold cup 55
+wait 25
+wait 18
+hold cleft 59
+wait 25
+shot rame2
+wait 18
+hold cleft 60
+wait 25
+shot rame3
+wait 18
+wait 88
+shot portillon
+wait 94
+quit

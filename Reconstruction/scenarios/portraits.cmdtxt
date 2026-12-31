@@ -1,0 +1,39 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 41
+hold cdown 32
+wait 22
+hold cleft 15
+wait 22
+hold cright 20
+wait 19
+hold cup 7
+wait 23
+shot bancG
+hold a 12
+wait 130
+wait 158
+hold a 12
+wait 220
+shot usapyon
+wait 42
+hold a 12
+wait 162
+wait 90
+hold a 12
+wait 116
+wait 67
+shot amieB
+wait 45
+quit

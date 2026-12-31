@@ -1,0 +1,121 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 94
+hold a 12
+wait 134
+wait 169
+hold y 12
+wait 206
+shot viseMarche
+pixel 960 207 8
+wait 110
+shot viseBal
+until lecture 632
+wait 166
+shot trouve
+hold a 12
+until exploration 470
+wait 140
+hold a 12
+until dialogue 412
+wait 159
+shot parler
+wait 127
+hold a 10
+wait 81
+hold a 10
+wait 81
+wait 22
+hold a 10
+wait 81
+hold a 10
+wait 81
+wait 22
+hold a 10
+wait 81
+hold a 10
+wait 81
+wait 22
+until preparation_combat 610
+wait 152
+shot pret
+click 204 173 12
+until cours_combat 1340
+wait 256
+shot introCible
+wait 39
+hold a 10
+wait 194
+hold a 10
+wait 194
+hold a 10
+wait 194
+wait 22
+hold a 10
+wait 194
+hold a 10
+wait 194
+hold a 10
+wait 194
+wait 22
+hold a 10
+wait 194
+hold a 10
+wait 194
+hold a 10
+wait 194
+wait 22
+hold a 10
+wait 194
+wait 22
+wait 44
+shot finExplication
+hold a 12
+until combat 740
+wait 120
+shot actif
+click 41 125 11
+until ciblage 320
+wait 45
+shot viser
+wait 41
+axis leftx -32000 15
+wait 33
+shot stick
+wait 23
+axis leftx 32000 15
+wait 33
+shot stickRetour
+wait 16
+drag 214 120 148 165 32
+wait 32
+shot glisse
+wait 19
+pixel 960 540 22
+wait 1
+shot tir
+wait 28
+shot lancer
+wait 64
+shot fin
+wait 49
+shot apres
+click 41 125 11
+until ciblage 405
+wait 70
+shot repriseTir
+click 94 185 11
+wait 74
+shot retire
+quit

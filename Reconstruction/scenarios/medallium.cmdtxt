@@ -1,0 +1,186 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 36
+click 102 194 11
+wait 142
+shot atlas
+wait 62
+drag 172 95 172 132 76
+wait 79
+shot loin
+wait 49
+click 68 194 32
+wait 63
+shot versOuest
+wait 36
+click 34 199 12
+wait 160
+shot retour
+wait 61
+drag 103 154 103 180 50
+wait 63
+shot mini
+wait 26
+click 102 139 11
+wait 165
+wait 41
+click 102 194 11
+wait 162
+shot quartier
+hold b 12
+wait 147
+shot vue2
+wait 30
+click 395 181 11
+wait 159
+shot pad
+wait 42
+click 392 138 12
+wait 69
+shot cible
+wait 26
+hold a 12
+wait 175
+shot medallium
+wait 24
+hold right 12
+wait 91
+shot deux
+wait 37
+hold left 12
+wait 88
+shot premier
+wait 32
+click 155 225 12
+wait 140
+shot index
+wait 32
+hold y 12
+wait 80
+shot tribu
+wait 22
+hold y 12
+wait 80
+shot rang
+wait 22
+hold y 12
+wait 80
+shot nom
+wait 22
+wait 53
+hold x 12
+wait 98
+shot bio2
+wait 22
+hold x 12
+wait 98
+shot bio3
+wait 22
+hold x 12
+wait 98
+shot bio1
+wait 22
+hold a 12
+wait 150
+shot modele
+wait 29
+hold x 12
+wait 126
+shot moyen
+wait 51
+click 214 121 13
+wait 126
+shot cibleZoom
+wait 42
+click 345 66 29
+wait 78
+shot zoom
+wait 22
+click 45 122 22
+wait 41
+shot tourne
+wait 24
+click 344 169 32
+wait 69
+shot redevient
+wait 28
+click 24 226 12
+wait 122
+shot bilan
+wait 43
+hold b 12
+wait 142
+shot carnet
+wait 38
+hold b 12
+wait 129
+shot dossier
+wait 33
+click 344 138 12
+wait 54
+hold a 12
+wait 154
+shot medailles
+wait 41
+hold a 12
+wait 149
+shot formation
+wait 61
+hold a 12
+wait 132
+shot menuFormation
+wait 25
+hold down 12
+wait 34
+hold a 12
+wait 128
+shot inventaireMedaille
+wait 60
+hold b 12
+wait 148
+shot retourEquip
+wait 24
+hold b 12
+wait 116
+shot retourMed
+wait 24
+hold right 12
+wait 51
+hold a 12
+wait 151
+shot reserve
+wait 34
+expand
+wait 33
+shot reserveRef
+wait 22
+expand
+wait 63
+shot reserveEns
+wait 35
+hold a 12
+wait 151
+shot actions
+wait 34
+expand
+wait 33
+shot actionsRef
+wait 22
+expand
+wait 63
+shot actionsEns
+wait 74
+quit

@@ -1,0 +1,32 @@
+PC Builder for personal European cartridge copies
+Clockwork by watchmakerers, with local adaptations
+https://github.com/watchmakerers/clockwork
+Revision 118cdcaee63d2f79b1ee36e2908eb8911e776f04
+See Clockwork.txt for the MIT license. Dear ImGui is included in Clockwork.
+Microsoft Visual C++ x64 runtime from Visual Studio Redist.
+Windows Forms launcher for Microsoft .NET Framework 4.8.
+
+Native libraries
+bzip2 1.0.8, curl 8.24.0, libarchive 3.8.9, libjpeg-turbo 3.2.2,
+liblzma 5.8.5, libspng 0.7.4, lz4 1.12.0, SDL3 3.5.2, zlib 1.4, zstd 1.6.0.
+
+Tools obtained on the user's machine
+Zig 0.13.0 from ziglang.org and embedded Python 3.14.6 from python.org.
+See Builder/downloads.json for pinned downloads and SHA-256 digests.
+Relevant projects include PyTorch, NumPy, Pillow, Zstandard, FFmpeg via
+imageio-ffmpeg and Real-ESRGAN AnimeVideo v3 by Xintao Wang.
+https://github.com/xinntao/Real-ESRGAN
+https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan
+https://pytorch.org/
+https://ffmpeg.org/
+
+Optional Radeon acceleration for local HD generation
+ONNX Runtime DirectML, ONNX, ml_dtypes, protobuf, packaging and FlatBuffers
+are installed on demand with their package notices. The optional ROCm
+backend uses an existing compatible installation of AMD PyTorch.
+https://onnxruntime.ai/
+https://onnx.ai/
+https://rocm.docs.amd.com/
+
+This community project is unaffiliated with the game's publisher.
+All game content and trademarks belong to their respective owners.

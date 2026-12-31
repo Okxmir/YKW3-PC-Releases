@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Yo-kai Watch 3 · PC Guide</title>
+<link rel="icon" href="Documentation/Images/icone.png">
+<style>
+:root{--ink:#132647;--text:#334862;--blue:#1263ad;--yellow:#ffd038;--coral:#d44030;--line:#c8d8e6;--pale:#f1f8fe}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;background:#fffdf6;color:var(--text);font:16px/1.53 "Segoe UI",system-ui,sans-serif}
+h1,h2,h3,p,figure,ol{margin:0}h1,h2,h3,strong,b,summary{color:var(--ink)}b,strong{font-weight:700}
+h1,h2,h3,.brand{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;line-height:1.13;font-weight:840;letter-spacing:-.03em}
+h1{font-size:clamp(36px,3.55vw,56px)}h2{font-size:clamp(30px,2.7vw,41px)}h3{font-size:21px}
+a{color:var(--blue);text-decoration-thickness:1.5px;text-underline-offset:4px}a:hover{color:var(--coral)}
+button,select{font:inherit;color:inherit;cursor:pointer}button{border:none;background:none;padding:0}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #ed7400;outline-offset:4px}
+code,.mono{font:600 .94em/1.45 Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
+img{display:block;max-width:100%}svg{display:block;flex:none}svg *{vector-effect:non-scaling-stroke}
+.wrap{width:min(1290px,91vw);margin-inline:auto}
+header{background:var(--ink);border-bottom:5px solid var(--yellow);color:#fff}
+header .wrap,nav,.brand,.sectionTitle,.tools,.carouselNav,.row{display:flex;align-items:center}
+header .wrap{min-height:77px;gap:26px;justify-content:space-between}
+.brand{font-size:23px;color:#fff;gap:12px;white-space:nowrap;letter-spacing:-.025em}
+.brand img{width:45px;height:45px;border:2px solid white;border-radius:13px}
+.brand small{color:var(--yellow);font-size:14px;letter-spacing:.01em;padding-left:13px;border-left:1px solid #586983}
+nav{column-gap:clamp(14px,2.4vw,36px);row-gap:12px;flex-wrap:wrap}
+nav a,.dark a{color:white;text-decoration:none;font-size:15px;font-weight:620}
+nav a:hover,.dark a:hover{color:var(--yellow);text-decoration:underline}
+.start{padding:clamp(40px,4.2vw,70px) 0;background:radial-gradient(ellipse at 22% 30%,#fffdf7 0%,rgba(255,253,247,.96) 32%,rgba(255,253,247,.3) 93%),radial-gradient(#91b9d03b 1.45px,transparent 1.5px) 0 0/14px 14px}
+.sides{display:grid;grid-template-columns: minmax(0,.84fr) minmax(0,1.35fr);gap:clamp(28px,4.2vw,68px);align-items:start}
+.eyebrow{display:flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.095em;text-transform:uppercase;color:#205d9a;margin-bottom:12px}
+.eyebrow:before{content:"";width:20px;height:9px;transform:skewX(-18deg);background:#ed5537;box-shadow:-5px 0 #fbc530}
+.lead{font-size:17px;margin-top:12px;max-width:48ch}
+ol{list-style:none;padding:0;margin:29px 0;counter-reset:step}
+li{counter-increment:step;position:relative;padding-left:53px}
+li+li{margin-top:22px}
+li:before{content:counter(step);position:absolute;left:1px;top:0;width:34px;height:34px;display:grid;place-items:center;
+background:var(--yellow);border:2px solid var(--ink);color:var(--ink);font-size:18px;font-weight:850;border-radius:50%;box-shadow:0 2px var(--ink)}
+li h3{margin-bottom:5px;font-size:19px;letter-spacing:-.016em}
+.hint{font-size:14px;border-left:4px solid var(--yellow);padding-left:14px}
+.softButton{display:inline;font-weight:740;color:var(--blue);text-decoration:underline;text-underline-offset:.18em}
+.softButton:hover{color:var(--coral)}
+.frame{background:var(--ink);border:4px solid var(--ink);border-radius:23px;box-shadow:0 5px 0 #8794ab44;overflow:hidden}
+.frame a{position:relative;display:block;cursor:zoom-in}
+#capture{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.tools{justify-content:space-between;gap:12px;margin:17px 0 8px;flex-wrap:wrap}
+.tools select{max-width:100%;padding:7px 30px 7px 0;font-weight:750;color:var(--ink);font-size:20px;background:transparent;border:0;border-bottom:2px solid var(--line);letter-spacing:-.022em}
+.carouselNav{gap:10px;color:var(--ink);font-weight:680;white-space:nowrap}
+#number{font-variant-numeric:tabular-nums;font-size:14px;letter-spacing:.02em;margin-right:5px}
+.circle{width:43px;height:43px;background:white;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;box-shadow:0 2px var(--ink)}
+.circle:hover{background:#ffdf71}.circle:active{box-shadow:none;transform:translateY(2px)}
+#legend{min-height:3em;font-size:16px}
+section:not(.start){padding:clamp(31px,3.8vw,60px) 0}
+#commandes{background:#eaf4fc;border-block:1px solid #bfd4e4}
+.sectionTitle{justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.switch{display:inline-flex;align-items:center;gap:3px;padding:4px;background:white;border:1px solid #bed1dd;border-radius:26px;max-width:100%}
+.switch button{border-radius:24px;padding:8px 19px;font-weight:680;min-height:40px;color:var(--ink)}
+.switch button[aria-pressed=true]{background:var(--ink);color:#fff}
+.switch button:hover:not([aria-pressed=true]){background:var(--pale)}
+.controlGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;column-gap:5vw;row-gap:0}
+.row{border-bottom:1px solid #c5d6e5;justify-content:space-between;gap:16px;min-height:52px;padding:9px 0}
+.row span:first-child{font-weight:620;color:var(--ink)}.keys{text-align:right}
+kbd{display:inline-block;min-width:31px;border:1.5px solid #7d93ad;border-radius:8px;background:#fff;margin:3px 1px;padding:2px 8px;box-shadow:0 2px 0 #9fb0c2;color:var(--ink);font:700 15px/1.43 "Segoe UI",sans-serif;text-align:center}
+.footnote{font-size:15px;margin-top:17px}
+#comparer .sides{align-items:center}
+#comparer h2{margin-bottom:20px}
+#comparer p+p{margin-top:14px}
+#pairGroup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 16px;width:min(100%,405px)}
+#pairGroup button{padding-inline:2px;min-width:0;font-size:clamp(14px,1.4vw,16px)}
+@media(max-width:350px){#pairGroup{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.compare{--x:30%}
+.compareKey{display:flex;align-items:center;justify-content:space-between;gap:14px;font-weight:700;font-size:14px;line-height:20px;margin-top:8px;font-variant-numeric:tabular-nums}
+.compareKey::before{content:"";order:1;height:5px;border-radius:4px;flex:1;background:linear-gradient(to right,#8494aa var(--x),#eda315 var(--x))}
+.compareKey .after{order:2}
+.zoomTools{display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:14px;margin-top:12px}
+#bigCompare{width:min(97vw,calc((100dvh - 127px)*1.777778),1920px);max-width:97vw;max-height:98dvh;border:0;border-radius:20px;padding:12px;background:var(--ink);color:white}
+#bigCompare::backdrop{background:#071731ec}
+#bigCompare .zoomTools{margin:0 5px 10px 8px;font-weight:700;font-size:16px}
+#bigCompare .planes{border-radius:11px;border:0}
+#zoomClose{min-height:36px;border-radius:22px;background:var(--yellow);padding:6px 16px;font-weight:750;color:var(--ink)}
+#zoomClose:hover{background:white}
+@media(max-width:510px){.zoomTools{flex-wrap:wrap;gap:5px 18px}.zoomTools span{font-size:13px}}
+.textLinks{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px}
+.textLinks a{font-weight:650;font-size:15px}
+.planes{position:relative;overflow:hidden;border:3px solid var(--ink);border-radius:19px;isolation:isolate;aspect-ratio:16/9;background:var(--ink)}
+.compare img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#original{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.divider{pointer-events:none;position:absolute;inset:0}
+.divider::before{content:"";position:absolute;left:var(--x);transform:translateX(-50%);top:0;height:100%;width:3px;background:white;box-shadow:0 0 5px #0f1730db}
+.divider svg{position:absolute;top:50%;left:clamp(25px,var(--x),calc(100% - 25px));transform:translate(-50%,-50%);background:var(--yellow);border:2px solid var(--ink);border-radius:50%;box-shadow:0 3px #162645;color:var(--ink);padding:10px}
+.compare input{position:absolute;inset:0;cursor:ew-resize;width:100%;height:100%;margin:0;opacity:0}
+.planes:focus-within{outline:3px solid #ed7400;outline-offset:3px}
+#conseils{background:white;border-top:1px solid var(--line)}
+#conseils .sides{grid-template-columns:1fr 2fr}
+.delais{width:100%;margin:0 0 16px;border:1px solid var(--line);border-radius:11px;border-spacing:0;overflow:hidden;text-align:right;font-size:15px;font-variant-numeric:tabular-nums}
+.delais th,.delais td{padding:10px 14px;vertical-align:middle}
+.delais tr>*:first-child{text-align:left}
+.delais thead{background:var(--ink);color:#fff}
+.delais tbody th{color:var(--ink);font-weight:620}
+.delais td{white-space:nowrap}.delais td:last-child{font-weight:750;color:#09569e}
+.delais tr+tr{background:var(--pale)}
+@media(max-width:580px){.delais{font-size:14px}.delais th,.delais td{padding:8px 6px}}
+details{border-bottom:1px solid var(--line)}details:first-child{border-top:1px solid var(--line)}
+summary{font-size:18px;font-weight:680;list-style:none;padding:17px 30px 17px 0;position:relative;cursor:pointer}
+summary:after{content:"+";font:700 25px/1 system-ui;position:absolute;right:4px;top:17px;color:var(--blue)}
+details[open] summary:after{content:"−"}details p{max-width:76ch;padding:0 25px 20px 0}details p+p{margin-top:-6px}
+footer{padding:27px 0;color:#e0e9fa;background:var(--ink)}
+footer .wrap{display:flex;align-items:center;gap:17px;justify-content:space-between;flex-wrap:wrap;font-size:14px}
+footer a{text-decoration:underline!important}footer .textLinks{margin:0}
+@media(max-width:980px){
+.start .sides,#comparer .sides,#conseils .sides{grid-template-columns:1fr}
+.wrap{width:min(90vw,760px)}
+header .wrap{padding:17px 0;gap:14px;align-items:flex-start;flex-direction:column}
+nav{column-gap:22px}
+.lead,#legend{max-width:100%}
+#legend{min-height:0}.controlGrid{grid-template-columns:1fr}
+}
+@media(max-width:590px){
+body{font-size:15px}.brand{font-size:20px;gap:8px}.brand small{font-size:13px;padding-left:9px}
+nav{gap:10px 15px}nav a{font-size:14px}.switch{width:100%}.switch button{flex:1;padding:7px 5px;font-size:14px}
+.tools select{width:100%;font-size:18px}.tools{margin-top:7px}.tools,.sectionTitle{gap:16px}
+.carouselNav{width:100%;justify-content:flex-end}#number{margin-right:auto}.frame{border-radius:13px}
+.row{font-size:14px;gap:10px}kbd{font-size:14px}.divider svg{padding:7px;width:36px;height:36px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header nav,button,.carouselNav,.switch,.compare input,.divider{display:none!important}.wrap{width:100%}.sides{display:block}figure{break-inside:avoid}section{break-before:auto}details>p{display:block}}
+</style>
+</head>
+<body id="debut">
+<header><div class="wrap">
+<div class="brand"><img src="Documentation/Images/icone.png" alt="">Yo-kai Watch 3 <small>PC guide</small></div>
+<nav aria-label="In the guide">
+<a href="#debut">Get started</a><a href="#commandes">Controls</a><a href="#comparer">Before and after</a><a href="#conseils">Help</a>
+</nav>
+</div></header>
+<main>
+<section class="start">
+<div class="wrap sides">
+<div>
+<div class="eyebrow">Windows · 1920 × 1080</div>
+<h1>Part I</h1>
+<p class="lead">The mini-card stays at the bottom left and shortcuts to the right. Click on Map to enlarge or on Switch to change target.</p>
+<ol>
+<li><h3>Choose your language</h3><p>Open <strong>Configurer.exe</strong> then <button id="versions" class="softButton" type="button">Jeu</button>. If your copy is missing, select its file with <strong>Add Game...</strong></p></li>
+<li><h3>Install your HD pack</h3><p>Keep settings <button id="options" class="softButton" type="button">Image</button> in full screen. Click on <b>Install and play</b> or on <b>Play</b> If the pack is ready.</p></li>
+<li><h3>Launch a game</h3><p>Valid with <kbd>K</kbd> as soon as possible, open the Yo-kai Pad with <kbd>I</kbd> and backup in the log.</p></li>
+</ol>
+<p class="hint">The game loads the texts, voices and images of the selected edition. Each language has its own diary.</p>
+</div>
+<figure id="photos" aria-label="Narrated captures">
+<div class="frame"><a id="open" href="Documentation/Images/titre.png" target="_blank" rel="noopener" title="Open in real size in a new tab"><img id="capture" src="Documentation/Images/titre.png" alt="Screen title of the game in 16:9" width="1920" height="1080"></a></div>
+<figcaption>
+<div class="tools">
+<select aria-label="Choose a capture" id="list"><option>Title screen</option></select>
+<div class="carouselNav">
+<span id="number"></span>
+<button class="circle" type="button" id="prev" aria-label="Previous capture"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="circle" type="button" id="next" aria-label="Next capture"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+<p id="legend" aria-live="polite">Choose "New game" to start. After a backup, select your part in the journal.</p>
+</figcaption></figure>
+</div>
+</section>
+<section id="commandes"><div class="wrap">
+<div class="sectionTitle">
+<h2>Default commands</h2>
+<div class="switch" role="group" aria-label="Device">
+<button type="button" aria-pressed="true" data-input="0">Keyboard</button>
+<button type="button" aria-pressed="false" data-input="1">Xbox</button>
+<button type="button" aria-pressed="false" data-input="2">PlayStation</button>
+</div></div>
+<div class="controlGrid" id="bindings"></div>
+<p id="tip" class="footnote" aria-live="polite"></p>
+<noscript><p>View the order table in <a href="INSTALLATION.txt">INSTALLATION.txt</a>.</p></noscript>
+</div></section>
+<section id="comparer"><div class="wrap sides">
+<div>
+<div class="eyebrow" id="comparePlace">At the Sparkopolis café</div>
+<h2>Before and after</h2>
+<div class="switch" id="pairGroup" role="group" aria-label="Scene to compare">
+<button type="button" aria-pressed="true" data-pair="pack">Dialogue</button>
+<button type="button" aria-pressed="false" data-pair="carte">Map</button>
+<button type="button" aria-pressed="false" data-pair="film">Video</button>
+<button type="button" aria-pressed="false" data-pair="pad">Yo-kai Pad</button>
+<button type="button" aria-pressed="false" data-pair="livre">Medallium</button>
+<button type="button" aria-pressed="false" data-pair="score">Meals</button>
+</div>
+<p id="compareTip" aria-live="polite">Moves the cursor to compare two shots of the same dialogue in 1080p. Observes the edge of the glasses, the letters of the first name and the leaves at the top of the stairs.</p>
+<p>On the left, the game uses original images. On the right, it loads HD packs. Both sides retain the same PC presentation.</p>
+<div class="textLinks"><a id="openSource" href="Documentation/Images/sans-pack.png" target="_blank" rel="noopener">Open original</a><a id="openHD" href="Documentation/Images/avec-pack.png" target="_blank" rel="noopener">Open HD version</a></div>
+</div>
+<div>
+<div id="compareHome">
+<div class="compare" id="compare">
+<div class="planes">
+<img loading="lazy" src="Documentation/Images/avec-pack.png" id="remaster" alt="Hailey's Dialogue with HD Textures">
+<img loading="lazy" src="Documentation/Images/sans-pack.png" id="original" alt="Same dialogue with original textures">
+<div class="divider"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg></div>
+<input type="range" min="0" max="100" value="30" aria-label="Percentage share of original catch" id="slider">
+</div>
+<div class="compareKey" aria-hidden="true"><span id="before" class="before">Original 30 per cent</span><span id="after" class="after">HD 70 %</span></div>
+</div>
+</div>
+<div class="zoomTools"><span>Drag the handle or use the arrows.</span><button type="button" class="softButton" id="zoomBtn" hidden>Enlarge</button></div>
+<dialog id="bigCompare" aria-labelledby="zoomTitle">
+<div class="zoomTools"><span id="zoomTitle"></span><button type="button" id="zoomClose">Close</button></div>
+</dialog>
+</div>
+</div></section>
+<section id="conseils"><div class="wrap sides">
+<div><div class="eyebrow">On this PC</div><h2>Practical assistance</h2><p class="lead">The game files and your data stay on your disk.</p></div>
+<div>
+<details open><summary>How do I find my part?</summary>
+<p>Open <b>YoKaiWatch3.exe</b> and select your page from the journal. After a change of disc, go through <b>Configurer.exe</b> If your diary seems empty, check that you have chosen the language of your part in <b>Jeu</b>.</p></details>
+<details id="delai"><summary>How long before you play?</summary>
+<p>After extracting the ZIP, the Windows program is already compiled and the HD database is ready. During the first test in French, the panel copied and checked the <b>@@TAILLE_FR@@Gio</b> of the local pack in <b>@@PACK_FR@@ s</b>. This step is included in the following times.</p>
+<table class="delais" aria-label="Time from the start of the configurator during testing">
+<thead><tr><th scope="col">Test on this PC</th><th scope="col">Title</th><th scope="col">Journal</th></tr></thead>
+<tbody><tr><th scope="row">French with installation</th><td>@@TITRE_FR@@ s</td><td>@@JOURNAL_FR@@ s</td></tr>
+<tr><th scope="row">English already installed</th><td>@@TITRE_EN@@ s</td><td>@@JOURNAL_EN@@ s</td></tr></tbody></table>
+<p>Ces <a href="Documentation/RAPPORT.html">measures</a> include boot screens and log-over. The speed of the disk or private server may vary the delay. Changing language does not require any recompilation.</p></details>
+<details><summary>How can I change my language?</summary>
+<p>Leave the game, open <b>Configurer.exe</b> then <b>Jeu</b>Choose the edition of your personal copy. The program uses its identifier to recognize French (ALZF), English (ALZP), Italian (ALZI), Spanish (ALZS) or German (ALZD).</p>
+<p>The first time, click on <b>Install and play</b>. Only the chosen supplement is copied, about 3.7 Gio. The program keeps installed packs and logs of each edition. You can resume an interrupted transfer by re-launching the same installation.</p></details>
+<details><summary>Where to find the files of the chosen language?</summary>
+<p>On this PC, the panel finds <code>D:\YoKaiWatch3-1080p\Packs</code> You can also move the folder <b>Packs</b> next to <b>YoKaiWatch3</b>, with its catalog and subfolder of the desired language. The ZIP contains the common HD database.</p>
+<p>The button <b>Source of packs</b> Also accepts another local folder or HTTPS address of your private repository. Leaves the field empty for automatic detection. No online shipping is required.</p></details>
+<details><summary>Where are the backups?</summary>
+<p>The sign <b>Files</b> allows to open parts and backup copies. The program keeps a copy at launch when a part already exists. Actions taken since the last backup in the log do not appear there.</p>
+<p>Before moving the game or restoring an old state, close both programs and copy the folder <b>Donations</b> Integer in a separate location. Keeps files from the same backup slot together.</p></details>
+<details><summary>What are the icons on the right for?</summary>
+<p>In exploration, the orange button <b>Radar</b> displays the hour at the top right. Click again on the button, turned green, to find the detector. <b>Search</b> for magnifying glass and <b>Yo-kai Pad</b> to open applications. Click areas are a little wider than images.</p>
+<p>The dial, the three shortcuts and the poster of the Wanted app are enlarged from the images of your edition, without IA or re-drawing. The labels under the Pad applications are treated separately. Other textures of the game use Real-ESRGAN.</p></details>
+<details><summary>A command is difficult to reach</summary>
+<p>With the magnifying glass, click at the place to be examined. In combat, chosen <strong>Target</strong> Then click on an opponent to pin. A slide moves the sight without throwing. At the controller, aims at the left stick and confirms with A of the game.</p>
+<p>In exploration, the available shortcuts are located under the watch. The bike and pocket mirror occupy the second row. Use the button on the map to open it. <kbd>F11</kbd> switch between window and full screen.</p>
+<p>To keep track of a layout difficulty, press <kbd>F12</kbd>. The capture and co-ordinates of the controls are in <code>Data</code>.</p></details>
+<details><summary>How to soften the contours?</summary>
+<p>In <b>Configurer.exe</b>, open <b>Image</b> and unchecks <b>Adaptive harm</b>. This keeps the HD textures and removes local reinforcement of contours, especially visible in close-up. The setting takes effect at the next launch.</p></details>
+<details><summary>How to smooth the contours of characters?</summary>
+<p>In <b>Image</b>, leave it <b>3D anticrenel</b> The game takes several samples per pixel on the edges of the models when the graphics card allows. Letters, cards and buttons keep their sharpness. On a slower PC, you can disable this option and then restart the game to compare.</p></details>
+<details><summary>What is the use of fluidity at 60 frames per second?</summary>
+<p>The game often calculates 30 images per second. The fluidity option creates intermediate images in compatible scenes. It is deactivated initially to avoid duplication. If the movement suits you, keep current settings.</p></details>
+<details><summary>How to control a texture encountered in play?</summary>
+<p>Press <kbd>F10</kbd> before entering the area, then again after driving. The engine can record textures still missing in <code>Data\dump\textures\yw3</code>. An empty folder is normal when the pack covers the loaded elements.</p>
+<p>If you've already got Python and Pillow, run it. <code>python .\Tools\addons.py</code> from the game's file. Inventory alone doesn't change anything. <a href="Documentation/RAPPORT.html#verifier-ou-completer-une-zone">Technical report</a> explains how to install a supplement and how to return to the pack.</p></details>
+<details><summary>What if a file is missing?</summary>
+<p>Check that ZIP has been extracted in full, with its DLL and folder <b>HD</b>. In <b>Configurer.exe</b>, open <b>Files</b> then click on <b>Check</b>. The control reads the files of the installation and leaves your parts intact. You can cancel it. If necessary, make a new extraction in an empty folder. Keep the previous one until you have checked your parts.</p></details>
+</div></div></section>
+</main>
+<footer class="dark"><div class="wrap">
+<p>Yo-kai Watch 3 · Five European editions · Personal use</p>
+<div class="textLinks"><a href="INSTALLATION.txt">Installation</a><a href="Documentation/RAPPORT.html">Technical report</a><a href="#debut">Back to top ↑</a></div>
+</div></footer>
+<script>
+"use strict";
+const images=/*GALERIE*/[];
+const el=id=>document.getElementById(id);
+const list=el('list');
+function show(n){
+  const i=(n+images.length)%images.length, item=images[i], file='Documentation/Images/'+item.nom+'.png';
+  el('capture').src=file;
+  el('capture').alt=item.titre;
+  el('open').href=file;
+  el('legend').textContent=item.legende;
+  el('number').textContent=(i+1)+' / '+images.length;
+  list.selectedIndex=i;
+}
+if(images.length){
+  list.replaceChildren(...images.map(row=>new Option(row.titre,row.nom)));
+  list.addEventListener('change',()=>show(list.selectedIndex));
+  el('next').addEventListener('click',()=>show(list.selectedIndex+1));
+  el('prev').addEventListener('click',()=>show(list.selectedIndex-1));
+  for(const [button,screen] of [['options','reglages'],['versions','panneau']])el(button).addEventListener('click',()=>{
+    show(images.findIndex(row=>row.nom===screen));
+    if(el('photos').getBoundingClientRect().top<0 || el('photos').getBoundingClientRect().bottom>innerHeight)
+      el('photos').scrollIntoView({block:'center'});
+  });
+  show(0);
+}
+const rows=[
+  ['Moving around','Z|Q|S|D','Left stick','Left stick'],
+  ['Navigate','←|↑|↓|→','D-pad','D-pad'],
+  ['A · Confirm','K','B','Circle'],
+  ['B · Back','J','A','Cross'],
+  ['X · Yo-kai Pad','I','Y','Triangle'],
+  ['Y · Watch','U','X','Square'],
+  ['L and R','A|E','LB|RB','L1|R1'],
+  ['ZL and ZR','1|3','LT|RT','L2|R2'],
+  ['Pause','Enter','Menu','Options'],
+  ['Select','Backspace','View','Create'],
+  ['Touch','Left click','Right stick|R3','Right stick|R3']
+];
+const tips=[
+  'AZERTY keyboard. On QWERTY, walk with W A S D and use Q and E for L and R. Keep left click pressed to draw or move a medal. Right click allows you to go back.',
+  'The letters displayed keep the position of the 3DS keys. For example, for action A, press the right button, marked B on Xbox. You can reverse the front buttons in Commands.',
+  'The letters displayed keep the position of the 3DS keys. For action A, press Circle. To draw a figure, hold R3 by moving the right stick.'
+];
+const tabs=Array.from(document.querySelectorAll('[data-input]'));
+function bindings(index){
+  tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  el('bindings').replaceChildren(...rows.map(data=>{
+    const row=document.createElement('div'), label=document.createElement('span'), keys=document.createElement('span');
+    row.className='row'; keys.className='keys'; label.textContent=data[0];
+    for(const entry of data[1+index].split('|')){
+      const k=document.createElement('kbd');k.textContent=entry;keys.append(k);
+    }
+    row.append(label,keys);return row;
+  }));
+  el('tip').textContent=tips[index];
+}
+tabs.forEach((b,i)=>b.addEventListener('click',()=>bindings(i)));
+bindings(0);
+const comparison={
+  pack:['At the Sparkopolis café','Hailey’s dialogue',el('compareTip').textContent],
+  carte:['St. Peanutsburg','Map of St. Peanutsburg','Look at the contours of the streets, the banner of the name and the icons. Both screenshots are taken on the same map, with the same level of zoom.'],
+  pad:['Applications of Yo-kai Pad','Icons and legends of Yo-kai Pad','Observe the clasp of the bag, contours of letters and control buttons at the bottom of the Pad.'],
+  livre:['The Yo-kai Medallium','Book cover and acquisition message','Compare the gildings of the book, then move the cursor along the sentence in green and black.'],
+  score:['The result of the meal','Meal card and score','The title and numbers follow the movement of the game. Compare the curve of the letters, the contour of the numbers and their shadow.'],
+  film:['Opening sequence','Image of the opening film','Compare the features of the drawing and the color flats on the same image of the opening film. The lyrics are composed separately by the game.']
+};
+const positions={pack:30,carte:44,film:56,pad:39,livre:50,score:46};
+let pair='pack';
+const pairButtons=Array.from(document.querySelectorAll('[data-pair]'));
+pairButtons.forEach(b=>b.addEventListener('click',()=>{
+  const id=b.dataset.pair;
+  pair=id;
+  el('slider').value=positions[id];
+  compareValue();
+  const [place,title,tip]=comparison[id];
+  const src=name=>'Documentation/Images/'+name+'-'+id+'.png';
+  pairButtons.forEach(it=>it.setAttribute('aria-pressed',String(it===b)));
+  el('comparePlace').textContent=place;
+  el('compareTip').textContent=tip;
+  el('original').alt=title+' with original graphics';
+  el('remaster').alt=title+' with HD packs';
+  el('openSource').href=el('original').src=src('sans');
+  el('openHD').href=el('remaster').src=src('avec');
+}));
+function compareValue(){
+  const x=el('slider').valueAsNumber;
+  el('compare').style.setProperty('--x',x+'%');
+  positions[pair]=x;
+  el('before').textContent='Original '+x+' %';
+  el('after').textContent='HD '+(100-x)+' %';
+  el('slider').setAttribute('aria-valuetext',x+' % d’origine, '+(100-x)+' % HD');
+}
+el('slider').addEventListener('input',compareValue);
+compareValue();
+const zoomer=el('bigCompare');
+if(typeof zoomer.showModal==='function'){
+  const openButton=el('zoomBtn');
+  openButton.hidden=false;
+  openButton.addEventListener('click',()=>{
+    el('zoomTitle').textContent=el('comparePlace').textContent;
+    zoomer.append(el('compare'));
+    zoomer.showModal();
+    el('slider').focus({preventScroll:true});
+  });
+  el('zoomClose').addEventListener('click',()=>zoomer.close());
+  zoomer.addEventListener('close',()=>{
+    el('compareHome').append(el('compare'));
+    openButton.focus({preventScroll:true});
+  });
+}
+</script>
+</body>
+</html>

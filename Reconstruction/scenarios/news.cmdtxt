@@ -1,0 +1,106 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+hold cup 91
+wait 30
+wait 28
+hold cup 54
+wait 40
+shot cuisine
+hold cright 10
+wait 43
+hold cup 89
+wait 43
+hold cup 51
+wait 43
+hold cleft 6
+wait 22
+hold a 12
+wait 200
+shot mom
+wait 82
+hold start 12
+wait 82
+wait 26
+click 210 198 12
+wait 85
+wait 33
+click 146 168 12
+wait 178
+wait 280
+shot mereSuite
+wait 200
+wait 54
+hold a 10
+wait 102
+hold a 10
+wait 102
+wait 22
+hold a 10
+wait 102
+hold a 10
+wait 102
+shot acte4
+wait 22
+hold a 10
+wait 102
+hold a 10
+wait 102
+wait 22
+hold a 10
+wait 102
+wait 22
+wait 100
+hold a 10
+wait 82
+wait 22
+hold a 10
+wait 82
+wait 22
+hold a 10
+wait 82
+wait 22
+hold a 10
+wait 82
+wait 22
+hold a 10
+wait 82
+shot nouvelles5
+wait 37
+hold down 12
+until reponses 230
+wait 64
+shot nouvellesA
+hold down 12
+wait 45
+shot nouvellesB
+expand
+wait 22
+shot alternate
+hold up 11
+wait 42
+shot nouvellesH
+click 170 57 11
+wait 68
+shot ok
+expand
+wait 80
+shot suite
+wait 35
+advance 0 f51fb260345d71e7 182 64 64 64 7400
+wait 82
+shot livre
+wait 64
+shot texte
+wait 44
+quit

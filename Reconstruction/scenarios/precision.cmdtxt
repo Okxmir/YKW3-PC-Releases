@@ -1,0 +1,66 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 45
+hold y 12
+until loupe 411
+wait 145
+shot loupe0
+wait 44
+pixel 1364 594 7
+wait 34
+shot delta1
+wait 15
+click 123 143 7
+wait 32
+shot delta2
+wait 18
+drag 123 143 289 68 27
+wait 35
+shot delta3
+wait 15
+drag 289 68 92 44 44
+wait 29
+shot delta4
+wait 20
+pixel 1525 860 8
+wait 33
+shot delta5
+wait 25
+click 214 120 12
+wait 26
+shot delta6
+wait 26
+drag 214 120 316 66 8
+wait 33
+shot delta7
+wait 17
+drag 316 66 64 148 15
+wait 33
+shot delta8
+wait 13
+drag 64 148 299 166 62
+wait 33
+shot delta9
+wait 25
+pixel 959 541 6
+wait 32
+shot delta10
+wait 33
+click 23 222 12
+wait 107
+shot repriseB
+quit

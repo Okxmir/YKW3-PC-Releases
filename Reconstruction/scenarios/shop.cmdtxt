@@ -1,0 +1,90 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+wait 24
+hold a 12
+until journal 512
+wait 117
+wait 15
+hold a 12
+wait 220
+wait 190
+shot debut
+wait 45
+hold cup 81
+wait 66
+shot caisse
+wait 28
+hold cright 23
+wait 42
+hold cup 45
+wait 61
+hold cdown 13
+wait 22
+hold cleft 14
+wait 37
+shot caissiere
+hold a 12
+wait 180
+shot commerce
+wait 68
+click 390 216 12
+wait 146
+shot choisir
+wait 48
+click 210 59 12
+wait 145
+shot boutique
+wait 96
+hold down 11
+wait 45
+hold down 11
+wait 46
+shot cher
+hold a 12
+wait 105
+shot refus
+wait 68
+click 219 117 12
+wait 106
+hold down 11
+wait 74
+shot gateau
+hold a 12
+wait 107
+shot qte
+wait 38
+click 366 107 12
+wait 56
+shot deux
+wait 43
+click 391 220 12
+wait 114
+shot valider
+wait 64
+click 145 162 12
+wait 163
+shot paye
+wait 97
+shot solde
+hold down 11
+wait 45
+hold down 11
+wait 43
+hold down 11
+wait 48
+shot finListe
+hold r 12
+wait 81
+shot rayon
+wait 34
+click 30 220 12
+wait 146
+shot merci
+wait 66
+hold a 12
+wait 150
+shot sortie
+wait 57
+quit

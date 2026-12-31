@@ -1,0 +1,91 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Style x:Key="Normal" TargetType="Button">
+        <Setter Property="FontFamily" Value="Segoe UI Semibold"/>
+        <Setter Property="FontSize" Value="15"/>
+        <Setter Property="Foreground" Value="#182746"/>
+        <Setter Property="Background" Value="#FFFDF8"/>
+        <Setter Property="BorderBrush" Value="#B4C0D4"/>
+        <Setter Property="Padding" Value="12,4"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Grid>
+                        <Border x:Name="Cadre" CornerRadius="10" Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1.25" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center" RecognizesAccessKey="True"/>
+                        </Border>
+                        <Border x:Name="Survol" CornerRadius="10" Background="#16FFFFFF" Visibility="Hidden" IsHitTestVisible="False"/>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="Cadre" Property="BorderBrush" Value="#1475C5"/>
+                            <Setter TargetName="Survol" Property="Visibility" Value="Visible"/>
+                        </Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="Cadre" Property="BorderBrush" Value="#087BBB"/>
+                            <Setter TargetName="Cadre" Property="BorderThickness" Value="2.5"/>
+                        </Trigger>
+                        <Trigger Property="IsPressed" Value="True">
+                            <Setter TargetName="Survol" Property="Visibility" Value="Visible"/>
+                            <Setter TargetName="Survol" Property="Background" Value="#24203666"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".44"/></Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="Jouer" TargetType="Button" BasedOn="{StaticResource Normal}">
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Grid>
+                        <Border Margin="0,5,0,0" Background="#07142F" CornerRadius="40"/>
+                        <Border x:Name="Coque" Margin="0,0,0,5" CornerRadius="40" Background="#182648" BorderThickness="3" BorderBrush="White">
+                            <Border x:Name="Coeur" Margin="2.4" Background="#FFDA27" BorderBrush="#F09F17" BorderThickness="0,0,0,4.5" CornerRadius="32">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </Border>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="Coeur" Property="Background" Value="#FFEF64"/>
+                        </Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Coque" Property="BorderBrush" Value="#5FE4FF"/></Trigger>
+                        <Trigger Property="IsPressed" Value="True"><Setter TargetName="Coque" Property="Margin" Value="0,4,0,1"/></Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="Interrupteur" TargetType="CheckBox">
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="CheckBox">
+                    <Grid Background="Transparent">
+                        <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Left"/>
+                        <Border x:Name="Rail" SnapsToDevicePixels="True" HorizontalAlignment="Right" VerticalAlignment="Center" Width="48" Height="27" Background="#B1BDD1" CornerRadius="15">
+                            <Border x:Name="Rond" HorizontalAlignment="Left" Width="21" Height="21" Background="White" Margin="3,0" CornerRadius="11">
+                                <Border.Effect><DropShadowEffect ShadowDepth="1.3" Color="#203350" Opacity=".3" BlurRadius="3"/></Border.Effect>
+                            </Border>
+                        </Border>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="Rail" Property="Background" Value="#1477C4"/>
+                            <Setter TargetName="Rond" Property="HorizontalAlignment" Value="Right"/>
+                        </Trigger>
+                        <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Rail" Property="Opacity" Value=".81"/></Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="Rail" Property="BorderThickness" Value="1"/>
+                            <Setter TargetName="Rail" Property="BorderBrush" Value="#FF8000"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".48"/></Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

@@ -1,0 +1,185 @@
+wait 550
+hold a 12
+wait 500
+until titre 640
+shot titre
+wait 24
+hold a 12
+until journal 512
+wait 117
+shot menu
+wait 15
+hold a 12
+wait 220
+shot reprise
+wait 190
+shot debut
+wait 38
+hold a 12
+wait 240
+shot borne
+wait 33
+click 210 198 12
+wait 143
+click 146 168 12
+wait 211
+hold a 10
+wait 73
+hold a 10
+wait 73
+hold a 10
+wait 73
+hold a 10
+wait 73
+wait 22
+hold a 10
+wait 73
+hold a 10
+wait 73
+hold a 10
+wait 73
+hold a 10
+wait 73
+wait 22
+hold a 10
+wait 73
+hold a 10
+wait 73
+hold a 10
+wait 73
+hold a 10
+wait 73
+wait 22
+hold a 10
+wait 73
+wait 22
+wait 113
+hold a 10
+wait 77
+hold a 10
+wait 77
+hold a 10
+wait 77
+hold a 10
+wait 77
+wait 22
+hold a 10
+wait 77
+hold a 10
+wait 77
+hold a 10
+wait 77
+hold a 10
+wait 77
+wait 22
+hold a 10
+wait 77
+hold a 10
+wait 77
+hold a 10
+wait 77
+hold a 10
+wait 77
+shot prof12
+wait 22
+hold a 10
+wait 77
+hold a 10
+wait 77
+wait 22
+wait 113
+shot profFin
+hold a 10
+wait 81
+hold a 10
+wait 81
+wait 22
+hold a 10
+wait 81
+hold a 10
+wait 81
+wait 22
+hold a 10
+wait 81
+hold a 10
+wait 81
+wait 22
+hold a 10
+wait 81
+hold a 10
+wait 81
+wait 22
+wait 113
+hold a 10
+wait 76
+hold a 10
+wait 76
+hold a 10
+wait 76
+shot tour3
+wait 22
+hold a 10
+wait 76
+hold a 10
+wait 76
+hold a 10
+wait 76
+wait 22
+hold a 10
+wait 76
+hold a 10
+wait 76
+hold a 10
+wait 76
+wait 22
+hold a 10
+wait 76
+hold a 10
+wait 76
+hold a 10
+wait 76
+wait 22
+wait 113
+until pieces 285
+wait 61
+shot depart
+click 210 221 12
+wait 96
+shot pivote
+wait 22
+click 210 221 12
+wait 86
+shot pivoteB
+wait 22
+click 275 95 12
+wait 149
+shot piece
+wait 22
+click 213 122 11
+wait 119
+shot tirage
+wait 45
+click 337 103 13
+wait 155
+shot lancer
+wait 65
+click 210 120 12
+wait 126
+shot roue1
+wait 280
+shot roue3
+wait 248
+shot roue4
+wait 193
+shot roue5
+wait 266
+until lot 640
+wait 125
+shot suitLot
+click 393 219 12
+wait 225
+shot gagne
+wait 75
+shot recu
+wait 45
+quit
