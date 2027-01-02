@@ -14,6 +14,11 @@ target_sources(runtime PRIVATE
 target_include_directories(runtime PRIVATE
   "${active}" "${shared}" "${work}/PadEightV2" "${host}/frontend" "${work}/BlastersOnline" "${host}/hle"
   "${host}/net" "${host}/kernel" "${host}/video/gpu" "${host}/video" "${work}/Release120")
-find_package(SPNG CONFIG REQUIRED)
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  pkg_check_modules(spng REQUIRED IMPORTED_TARGET spng)
+  add_library(spng::spng ALIAS PkgConfig::spng)
+else()
+  find_package(SPNG CONFIG REQUIRED)
+endif()
 target_link_libraries(runtime PUBLIC spng::spng)
 set_target_properties(clockwork PROPERTIES OUTPUT_NAME Engine)

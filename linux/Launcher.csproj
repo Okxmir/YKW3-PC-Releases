@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Launcher</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.40</Version>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.24" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.24" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.24" />
+    <Compile Include="../work/Dungeons/InfiniteInferno/Inferno.cs;../work/Release123/Compiled/Catalog.cs;../work/Release123/Compiled/Group.cs;../work/BlastersOnline/Project.cs;../work/SingleROM/Updates/Trust.cs" />
+    <EmbeddedResource Include="../work/Release123/Compiled/Inferno.*.gz;../work/Release123/Compiled/MenuTextureHints" WithCulture="false" LogicalName="%(Filename)%(Extension)" />
+    <Content Include="../work/Release136/Fresh/sdk/*" Link="sdk/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

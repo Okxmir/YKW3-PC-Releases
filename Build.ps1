@@ -12,6 +12,6 @@ $src="$PSScriptRoot\work\sources\clockwork"
 foreach($part in 'Builder','sdk','Licenses','Readme.txt'){Copy-Item "$rel\Fresh\$part" $Build -Recurse -Force}
 Push-Location $Build
 try{
- & cl.exe /nologo /std:c++20 /utf-8 /EHsc /O2 /MD /LD "/I$src\runtime\src" "/I$src\runtime\src\video" "/I$src\runtime\include" "/I$PSScriptRoot\work\build" "$PSScriptRoot\Reconstruction\src\codec.cpp" "$src\runtime\src\level5.cpp" /Fe:Builder\codec.dll
+ & cl.exe /nologo /std:c++20 /utf-8 /EHsc /O2 /MD /LD "/I$src\runtime\src" "/I$src\runtime\src\video" "/I$src\runtime\include" "/I$PSScriptRoot\work\build" "$PSScriptRoot\linux\pack.cpp" "$src\runtime\src\level5.cpp" /Fe:Builder\codec.dll
  if($LASTEXITCODE){throw 'HD decoder build failed'}
 }finally{Pop-Location}

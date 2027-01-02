@@ -37,7 +37,12 @@ void persist(const fs::path& path){
  auto tmp=ledger;tmp+=L".tmp";
  std::ofstream out(tmp,std::ios::binary|std::ios::trunc);
  out.write((char*)used,sizeof(used));out.close();
+#ifdef _WIN32
  if(out && MoveFileExW(tmp.c_str(),ledger.c_str(),MOVEFILE_REPLACE_EXISTING|MOVEFILE_WRITE_THROUGH)){
+#else
+ if(out)fs::rename(tmp,ledger,ec);
+ if(out && !ec){
+#endif
     changed=false;LOG("banque: stock sauvegarde");
  }else LOG("banque: erreur ecriture stock");
 }

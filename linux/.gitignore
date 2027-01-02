@@ -1,0 +1,5 @@
+bin/
+obj/
+*.user
+.avalonia-build-tasks/
+YKW3-Online.json

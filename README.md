@@ -6,7 +6,15 @@ This request covers my contributions. Retain all original copyright and license 
 
 ## About this copy
 
-This is the public source tree for [YKW3-PC 1.0.40](https://github.com/Okxmir/YKW3-PC-Releases/releases/tag/v1.0.40). Use the main branch or the **YKW3-PC-Source-1.0.40-EN.zip** release asset. GitHub's automatic source archives for the original v1.0.40 tag still point to the earlier source snapshot.
+This source tree builds the [Windows 1.0.40 launcher](https://github.com/Okxmir/YKW3-PC-Releases/releases/tag/v1.0.40) and the [native Linux x86-64 preview](https://github.com/Okxmir/YKW3-PC-Releases/releases/tag/v1.0.40-linux-preview.1). For both platforms use main or the **YKW3-PC-Source-1.0.40-Windows-Linux.zip** asset on the Linux preview. The original Windows tag and its historical source archives are unchanged.
+
+## Linux x86-64
+
+For a first installation, download [YKW3-Linux-Online-x86_64.zip](https://github.com/Okxmir/YKW3-PC-Releases/releases/download/v1.0.40-linux-preview.1/YKW3-Linux-Online-x86_64.zip) and extract the entire folder. Keep the online profile beside the AppImage. The separate AppImage asset is for automatic updates. See the [Linux guide](linux/README.md) for dependencies, source builds, signed updates and user data locations.
+
+Ubuntu 24.04 CI verified launcher startup, native module compilation, sample HD processing and menu routing in five languages. The Linux and Windows network clients exchanged test traffic in both directions for all three activities. Full Linux gameplay with a cartridge and two-player sessions still need confirmation.
+
+## Current features
 
 Changes since the 1.0.36 source snapshot include multiplayer menu routing for dual screens, HD stripe and face recovery, and updated battle icons and menu lettering for the English, French, German, Italian and Spanish editions. The engine includes the artwork patches. Applying them requires matching HD textures.
 
@@ -26,7 +34,7 @@ $env:VCPKG_ROOT = 'C:\vcpkg'
 pwsh -NoProfile -File .\Build.ps1
 ~~~
 
-The build creates Engine.exe, Launcher.exe, Builder.exe, Builder\codec.dll and supporting files in build. It checks that the launcher embeds and selects the newly compiled engine. Pass -Jobs 4 to limit parallel compilation. Run Engine.ps1 to build just the engine.
+The Windows build also uses linux/pack.cpp for the shared native HD encoder. Keep the linux directory when building on Windows. The build creates Engine.exe, Launcher.exe, Builder.exe, Builder\codec.dll and supporting files in build. It checks that the launcher embeds and selects the newly compiled engine. Pass -Jobs 4 to limit parallel compilation. Run Engine.ps1 to build just the engine.
 
 To build the optional ctrx and recomp tools, install Rust with a Cargo version supporting the 2024 edition and run Tools.ps1. This optional step was not tested when this archive was prepared. Building the executables alone does not install the game.
 

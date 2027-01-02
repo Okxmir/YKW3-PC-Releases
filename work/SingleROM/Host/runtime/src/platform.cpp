@@ -43,7 +43,11 @@ std::filesystem::path data_dir() {
         else if (auto home = env("HOME")) base = std::filesystem::path(home) / ".local" / "share";
 #endif
         if (base.empty()) fatal("could not find a user data directory");
+        #if defined(__linux__)
+        auto d = env("YKW3_DATA") ? std::filesystem::path(env("YKW3_DATA")) : base / "ykw3" / "Data";
+#else
         auto d = base / "yw2-recomp";
+#endif
         std::filesystem::create_directories(d);
         return d;
     }();

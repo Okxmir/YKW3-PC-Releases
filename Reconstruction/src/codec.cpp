@@ -4,7 +4,11 @@
 #include <cstring>
 #include "decoder.inc"
 
+#ifdef _WIN32
 #define API extern "C" __declspec(dllexport)
+#else
+#define API extern "C" __attribute__((visibility("default")))
+#endif
 using ArcEntry = void (*)(const char*, uint64_t, uint64_t);
 API int list_archive(const uint8_t* src, size_t n, ArcEntry add) {
     auto arc = level5::read_arc0([&](uint64_t off, void* out, uint64_t len) {
