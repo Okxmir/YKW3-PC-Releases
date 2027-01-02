@@ -1,4 +1,4 @@
-# YKW3-PC 1.0.36 • Source code
+# YKW3-PC 1.0.40 • Source code
 
 **Credit required. If you use, modify, or redistribute this project or any part of my work, please credit Okami ([@Okxmir](https://github.com/Okxmir)) and link to [YKW3-PC](https://github.com/Okxmir/YKW3-PC-Releases). Keep this credit visible in your README and in the credits of any application you distribute.**
 
@@ -6,7 +6,11 @@ This request covers my contributions. Retain all original copyright and license 
 
 ## About this copy
 
-This source package is based on the 1.0.36 PC launcher. That release adds the “Low FPS? Hold Ctrl and click Play” hint and uses the 1.0.35 engine. The developer documentation, file layout and build instructions in this copy use English. The game retains its five European languages. Localized text, internal identifiers, test inputs, hashes and protocol values may use other languages.
+This is the public source tree for [YKW3-PC 1.0.40](https://github.com/Okxmir/YKW3-PC-Releases/releases/tag/v1.0.40). Use the main branch or the **YKW3-PC-Source-1.0.40-EN.zip** release asset. GitHub's automatic source archives for the original v1.0.40 tag still point to the earlier source snapshot.
+
+Changes since the 1.0.36 source snapshot include multiplayer menu routing for dual screens, HD stripe and face recovery, and updated battle icons and menu lettering for the English, French, German, Italian and Spanish editions. The engine includes the artwork patches. Applying them requires matching HD textures.
+
+The developer documentation, file layout and build instructions in this copy use English. The game retains its five European languages. Localized text, internal identifiers, test inputs, hashes and protocol values may use other languages.
 
 The archive contains source code, build resources, test scripts and graphics tools. Supply your own game data, toolchain and external libraries. ROMs, generated game modules, player profiles, saved games, private signing keys, compiled executables and dependency binaries are excluded.
 
@@ -37,9 +41,10 @@ This copy omits the original Supabase hostname, publishable key, shared matchmak
 
 ## Source map
 
-- work/Release136 contains the active launcher and engine changes, shaders, and release scripts. Fresh/Builder and Fresh/sdk contain the HD builder code and module interfaces.
+- work/Release140 contains the current input routing, GPU texture recovery, remaster integration and embedded HD atlas. Atlas.inc holds the compressed artwork, rectangles and sheet lookup table used by Atlas.h. No artwork generation step is needed. See [release notes](work/Release140/Notes.md).
+- work/Release136 contains the shared launcher, engine components, shaders and historical release scripts. Fresh/Builder and Fresh/sdk contain the HD builder code and module interfaces.
 - Production.cmake selects current C++ files on top of work/SingleROM/Host. BuildLauncher.ps1 under work/Release136 selects C# files, the launcher theme and the five languages of the Infinite Inferno patches. Earlier folder numbers identify the origin of shared components.
 - work/sources/clockwork contains upstream code and Rust tools. Reconstruction contains the decoder, graphics preparation scripts and older development utilities.
 - Start with Build.ps1. Historical test, packaging and publishing scripts may refer to other versions, local fixtures and example paths. Review them before use. The historical notes describe the versions they were written for.
 
-MANIFEST.sha256 lists the digest of each file in this source package except itself. The original signed release inventory under work/Release136/Fresh describes the official binary distribution. It does not authenticate a custom build or the translated sources. Third-party notices are in Fresh/Licenses and the respective source directories.
+MANIFEST.sha256 lists the digest of each file in this source package except itself, using the exact bytes stored in Git. Verify it before building or converting line endings. The original signed release inventory under work/Release140/Fresh describes the official binary distribution. It does not authenticate a custom build or the translated sources. Third-party notices are in work/Release136/Fresh/Licenses and the respective source directories.
